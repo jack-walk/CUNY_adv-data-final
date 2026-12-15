@@ -1,0 +1,172 @@
+chain,theater,film,count,oc_actual,oc_required,over_under,is_violation
+AMC,AMC 19th St. East 6,Behemoth!,4,0,1,-1,True
+AMC,AMC 19th St. East 6,Club Kid,34,2,4,-2,True
+AMC,AMC 19th St. East 6,Elsinore,35,2,4,-2,True
+AMC,AMC 19th St. East 6,Focker In-Law,35,2,4,-2,True
+AMC,AMC 19th St. East 6,The Hunger Games: Sunrise on the Reaping,28,2,4,-2,True
+AMC,AMC 19th St. East 6,Wild Horse Nine,27,1,4,-3,True
+AMC,AMC 19th St. East 6,You Can See Everything,25,2,4,-2,True
+AMC,AMC 34th Street 14,Above the Below,1,0,0,0,False
+AMC,AMC 34th Street 14,Behemoth!,6,0,2,-2,True
+AMC,AMC 34th Street 14,Club Kid,32,4,4,0,False
+AMC,AMC 34th Street 14,Disney's Hexed,38,4,4,0,False
+AMC,AMC 34th Street 14,Ebenezer,23,4,4,0,False
+AMC,AMC 34th Street 14,Elsinore,32,4,4,0,False
+AMC,AMC 34th Street 14,Focker In-Law,49,4,4,0,False
+AMC,AMC 34th Street 14,I Play Rocky,31,4,4,0,False
+AMC,AMC 34th Street 14,November 1963,1,0,0,0,False
+AMC,AMC 34th Street 14,Paper Tiger,31,4,4,0,False
+AMC,AMC 34th Street 14,Prince 3121 Las Vegas Live,1,0,0,0,False
+AMC,AMC 34th Street 14,The Further Mis-Adventures Of Cliff Booth,25,4,4,0,False
+AMC,AMC 34th Street 14,The Hunger Games: Sunrise on the Reaping,85,4,4,0,False
+AMC,AMC 34th Street 14,Violent Night 2,5,0,2,-2,True
+AMC,AMC 34th Street 14,Wild Horse Nine,13,4,4,0,False
+AMC,AMC 34th Street 14,Wildwood,18,4,4,0,False
+AMC,AMC 34th Street 14,You Can See Everything,13,4,4,0,False
+AMC,AMC 84th Street 6,Disney's Hexed,32,2,4,-2,True
+AMC,AMC 84th Street 6,Ebenezer,6,2,2,0,False
+AMC,AMC 84th Street 6,Focker In-Law,38,2,4,-2,True
+AMC,AMC 84th Street 6,Paper Tiger,2,0,0,0,False
+AMC,AMC 84th Street 6,The Cat in the Hat,16,2,4,-2,True
+AMC,AMC 84th Street 6,The Hunger Games: Sunrise on the Reaping,48,4,4,0,False
+AMC,AMC 84th Street 6,Violent Night 2,4,0,1,-1,True
+AMC,AMC 84th Street 6,You Can See Everything,25,2,4,-2,True
+AMC,AMC Bay Plaza Cinema 13,Above the Below,2,0,0,0,False
+AMC,AMC Bay Plaza Cinema 13,Behemoth!,4,0,1,-1,True
+AMC,AMC Bay Plaza Cinema 13,Clayface,22,4,4,0,False
+AMC,AMC Bay Plaza Cinema 13,Club Kid,24,4,4,0,False
+AMC,AMC Bay Plaza Cinema 13,Disney's Hexed,60,6,4,2,False
+AMC,AMC Bay Plaza Cinema 13,Ebenezer,15,0,4,-4,True
+AMC,AMC Bay Plaza Cinema 13,Focker In-Law,43,8,4,4,False
+AMC,AMC Bay Plaza Cinema 13,Hershey,28,4,4,0,False
+AMC,AMC Bay Plaza Cinema 13,I Play Rocky,28,4,4,0,False
+AMC,AMC Bay Plaza Cinema 13,Paper Tiger,25,4,4,0,False
+AMC,AMC Bay Plaza Cinema 13,Rehearsals for a Revolution,3,0,0,0,False
+AMC,AMC Bay Plaza Cinema 13,The Cat in the Hat,37,4,4,0,False
+AMC,AMC Bay Plaza Cinema 13,The Hunger Games: Sunrise on the Reaping,59,4,4,0,False
+AMC,AMC Bay Plaza Cinema 13,Violent Night 2,4,0,1,-1,True
+AMC,AMC Bay Terrace 6,Behemoth!,4,0,1,-1,True
+AMC,AMC Bay Terrace 6,Club Kid,23,1,4,-3,True
+AMC,AMC Bay Terrace 6,Disney's Hexed,34,2,4,-2,True
+AMC,AMC Bay Terrace 6,Ebenezer,9,2,3,-1,True
+AMC,AMC Bay Terrace 6,Focker In-Law,34,2,4,-2,True
+AMC,AMC Bay Terrace 6,Paper Tiger,13,2,4,-2,True
+AMC,AMC Bay Terrace 6,The Cat in the Hat,15,2,4,-2,True
+AMC,AMC Bay Terrace 6,The Hunger Games: Sunrise on the Reaping,36,2,4,-2,True
+AMC,AMC Empire 25,Aakasamlo Oka Tara,4,0,1,-1,True
+AMC,AMC Empire 25,Above the Below,4,0,1,-1,True
+AMC,AMC Empire 25,Alias Rukmini,1,0,0,0,False
+AMC,AMC Empire 25,Andrew Lloyd Webber's Starlight Express - Live On Stage,7,0,2,-2,True
+AMC,AMC Empire 25,Behemoth!,4,0,1,-1,True
+AMC,AMC Empire 25,Bhogi,5,0,2,-2,True
+AMC,AMC Empire 25,Bitter Christmas,25,0,4,-4,True
+AMC,AMC Empire 25,Club Kid,34,4,4,0,False
+AMC,AMC Empire 25,Cosmic Samson,7,0,2,-2,True
+AMC,AMC Empire 25,Disney's Hexed,49,5,4,1,False
+AMC,AMC Empire 25,ENE Repeat,8,0,2,-2,True
+AMC,AMC Empire 25,Ebenezer,31,4,4,0,False
+AMC,AMC Empire 25,Elsinore,33,4,4,0,False
+AMC,AMC Empire 25,Flavia Girl Detective,1,0,0,0,False
+AMC,AMC Empire 25,Focker In-Law,57,5,4,1,False
+AMC,AMC Empire 25,Hershey,26,5,4,1,False
+AMC,AMC Empire 25,How to Rob a Bank,6,1,2,-1,True
+AMC,AMC Empire 25,I Play Rocky,35,4,4,0,False
+AMC,AMC Empire 25,Iron Boy,5,0,2,-2,True
+AMC,AMC Empire 25,Josephine,4,0,1,-1,True
+AMC,AMC Empire 25,La Bola Negra,35,0,4,-4,True
+AMC,AMC Empire 25,Minotaur,35,0,4,-4,True
+AMC,AMC Empire 25,NMIXX (EPISODE 1: ZERO FRONTIER) FINALE LIVE VIEWING,1,0,0,0,False
+AMC,AMC Empire 25,November 1963,3,0,0,0,False
+AMC,AMC Empire 25,Paper Tiger,28,4,4,0,False
+AMC,AMC Empire 25,Popiwa,1,0,0,0,False
+AMC,AMC Empire 25,Prince 3121 Las Vegas Live,1,0,0,0,False
+AMC,AMC Empire 25,RBO - Nutcracker (2026),1,0,0,0,False
+AMC,AMC Empire 25,The Cat in the Hat,12,3,3,0,False
+AMC,AMC Empire 25,The Fox,2,0,0,0,False
+AMC,AMC Empire 25,The Further Mis-Adventures Of Cliff Booth,32,4,4,0,False
+AMC,AMC Empire 25,The Gallerist,3,0,0,0,False
+AMC,AMC Empire 25,The Hunger Games: Sunrise on the Reaping,106,4,4,0,False
+AMC,AMC Empire 25,The Only Living Pickpocket In New York,15,2,4,-2,True
+AMC,AMC Empire 25,Violent Night 2,5,0,2,-2,True
+AMC,AMC Empire 25,Vrushakarma,2,0,0,0,False
+AMC,AMC Empire 25,Wicker,8,2,2,0,False
+AMC,AMC Empire 25,Wild Horse Nine,29,3,4,-1,True
+AMC,AMC Empire 25,Wildwood,32,3,4,-1,True
+AMC,AMC Empire 25,Yeh Prem Mol Liya,14,0,4,-4,True
+AMC,AMC Empire 25,You Can See Everything,26,3,4,-1,True
+AMC,AMC Fresh Meadows 7,Disney's Hexed,31,4,4,0,False
+AMC,AMC Fresh Meadows 7,Ebenezer,18,4,4,0,False
+AMC,AMC Fresh Meadows 7,Focker In-Law,38,4,4,0,False
+AMC,AMC Fresh Meadows 7,I Play Rocky,31,4,4,0,False
+AMC,AMC Fresh Meadows 7,The Further Mis-Adventures Of Cliff Booth,31,4,4,0,False
+AMC,AMC Fresh Meadows 7,The Hunger Games: Sunrise on the Reaping,52,4,4,0,False
+AMC,AMC Fresh Meadows 7,Violent Night 2,6,0,2,-2,True
+AMC,AMC Kips Bay 15,Behemoth!,4,0,1,-1,True
+AMC,AMC Kips Bay 15,Club Kid,29,5,4,1,False
+AMC,AMC Kips Bay 15,Disney's Hexed,33,3,4,-1,True
+AMC,AMC Kips Bay 15,Ebenezer,6,2,2,0,False
+AMC,AMC Kips Bay 15,Elsinore,33,4,4,0,False
+AMC,AMC Kips Bay 15,Focker In-Law,54,4,4,0,False
+AMC,AMC Kips Bay 15,Hershey,10,3,3,0,False
+AMC,AMC Kips Bay 15,I Play Rocky,19,2,4,-2,True
+AMC,AMC Kips Bay 15,Paper Tiger,30,4,4,0,False
+AMC,AMC Kips Bay 15,The Cat in the Hat,1,0,0,0,False
+AMC,AMC Kips Bay 15,The Further Mis-Adventures Of Cliff Booth,26,3,4,-1,True
+AMC,AMC Kips Bay 15,The Hunger Games: Sunrise on the Reaping,57,5,4,1,False
+AMC,AMC Kips Bay 15,Violent Night 2,4,0,1,-1,True
+AMC,AMC Kips Bay 15,Wild Horse Nine,23,3,4,-1,True
+AMC,AMC Kips Bay 15,Wildwood,9,2,3,-1,True
+AMC,AMC Kips Bay 15,You Can See Everything,23,4,4,0,False
+AMC,AMC Lincoln Square 13,Behemoth!,5,0,2,-2,True
+AMC,AMC Lincoln Square 13,Club Kid,34,4,4,0,False
+AMC,AMC Lincoln Square 13,Disney's Hexed,34,5,4,1,False
+AMC,AMC Lincoln Square 13,Ebenezer,7,0,2,-2,True
+AMC,AMC Lincoln Square 13,Elsinore,35,4,4,0,False
+AMC,AMC Lincoln Square 13,Focker In-Law,53,4,4,0,False
+AMC,AMC Lincoln Square 13,I Play Rocky,35,4,4,0,False
+AMC,AMC Lincoln Square 13,Josephine,28,0,4,-4,True
+AMC,AMC Lincoln Square 13,Paper Tiger,23,4,4,0,False
+AMC,AMC Lincoln Square 13,The Further Mis-Adventures Of Cliff Booth,25,2,4,-2,True
+AMC,AMC Lincoln Square 13,The Hunger Games: Sunrise on the Reaping,61,6,4,2,False
+AMC,AMC Lincoln Square 13,Violent Night 2,5,0,2,-2,True
+AMC,AMC Lincoln Square 13,Wild Horse Nine,29,1,4,-3,True
+AMC,AMC Lincoln Square 13,You Can See Everything,26,3,4,-1,True
+AMC,AMC Magic Johnson Harlem 9,Above the Below,3,0,0,0,False
+AMC,AMC Magic Johnson Harlem 9,Club Kid,32,4,4,0,False
+AMC,AMC Magic Johnson Harlem 9,Disney's Hexed,40,4,4,0,False
+AMC,AMC Magic Johnson Harlem 9,Ebenezer,6,2,2,0,False
+AMC,AMC Magic Johnson Harlem 9,Ebenezer: Sensory Friendly Screening,1,0,0,0,False
+AMC,AMC Magic Johnson Harlem 9,Focker In-Law,38,4,4,0,False
+AMC,AMC Magic Johnson Harlem 9,How to Rob a Bank,6,2,2,0,False
+AMC,AMC Magic Johnson Harlem 9,I Play Rocky,25,4,4,0,False
+AMC,AMC Magic Johnson Harlem 9,Prince 3121 Las Vegas Live,1,0,0,0,False
+AMC,AMC Magic Johnson Harlem 9,The Cat in the Hat,22,4,4,0,False
+AMC,AMC Magic Johnson Harlem 9,The Hunger Games: Sunrise on the Reaping,49,4,4,0,False
+AMC,AMC Magic Johnson Harlem 9,Violent Night 2,5,0,2,-2,True
+AMC,AMC Magic Johnson Harlem 9,You Can See Everything,23,4,4,0,False
+AMC,AMC Orpheum 7,Behemoth!,4,0,1,-1,True
+AMC,AMC Orpheum 7,Club Kid,18,4,4,0,False
+AMC,AMC Orpheum 7,Focker In-Law,33,4,4,0,False
+AMC,AMC Orpheum 7,The Hunger Games: Sunrise on the Reaping,49,4,4,0,False
+AMC,AMC Orpheum 7,Wild Horse Nine,16,4,4,0,False
+AMC,AMC Orpheum 7,You Can See Everything,27,4,4,0,False
+AMC,AMC Staten Island 11,Behemoth!,3,0,0,0,False
+AMC,AMC Staten Island 11,Club Kid,26,4,4,0,False
+AMC,AMC Staten Island 11,Disney's Hexed,37,4,4,0,False
+AMC,AMC Staten Island 11,Ebenezer,30,4,4,0,False
+AMC,AMC Staten Island 11,Focker In-Law,55,4,4,0,False
+AMC,AMC Staten Island 11,Hershey,15,4,4,0,False
+AMC,AMC Staten Island 11,I Play Rocky,31,4,4,0,False
+AMC,AMC Staten Island 11,The Cat in the Hat,18,4,4,0,False
+AMC,AMC Staten Island 11,The Further Mis-Adventures Of Cliff Booth,28,4,4,0,False
+AMC,AMC Staten Island 11,The Hunger Games: Sunrise on the Reaping,57,4,4,0,False
+AMC,AMC Staten Island 11,Violent Night 2,5,0,2,-2,True
+AMC,AMC Village 7,Disney's Hexed,28,4,4,0,False
+AMC,AMC Village 7,Ebenezer,14,4,4,0,False
+AMC,AMC Village 7,Focker In-Law,34,4,4,0,False
+AMC,AMC Village 7,How to Rob a Bank,6,2,2,0,False
+AMC,AMC Village 7,I Play Rocky,33,4,4,0,False
+AMC,AMC Village 7,The Hunger Games: Sunrise on the Reaping,46,5,4,1,False
+AMC,AMC Village 7,Violent Night 2,4,0,1,-1,True
+AMC,AMC Village 7,Wicker,16,4,4,0,False
+AMC,AMC Village 7,You Can See Everything,18,4,4,0,False

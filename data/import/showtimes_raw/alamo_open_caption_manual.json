@@ -1,0 +1,172 @@
+{
+  "open_caption_screenings": [
+    {
+      "date": "2026-11-20",
+      "theater": "Alamo Downtown Brooklyn",
+      "theater_key": "downtown-brooklyn",
+      "film": "Club Kid",
+      "time_12h": "6:30pm",
+      "time_24h": "18:30"
+    },
+    {
+      "date": "2026-11-20",
+      "theater": "Alamo Downtown Brooklyn",
+      "theater_key": "downtown-brooklyn",
+      "film": "Ebenezer",
+      "time_12h": "6pm",
+      "time_24h": "18:00"
+    },
+    {
+      "date": "2026-11-20",
+      "theater": "Alamo Downtown Brooklyn",
+      "theater_key": "downtown-brooklyn",
+      "film": "Elsinore",
+      "time_12h": "9pm",
+      "time_24h": "21:00"
+    },
+    {
+      "date": "2026-11-20",
+      "theater": "Alamo Downtown Brooklyn",
+      "theater_key": "downtown-brooklyn",
+      "film": "Paper Tiger",
+      "time_12h": "9:30pm",
+      "time_24h": "21:30"
+    },
+    {
+      "date": "2026-11-20",
+      "theater": "Alamo Lower Manhattan",
+      "theater_key": "lower-manhattan",
+      "film": "The Hunger Games: Sunrise on the Reaping",
+      "time_12h": "10am",
+      "time_24h": "10:00"
+    },
+    {
+      "date": "2026-11-20",
+      "theater": "Alamo Lower Manhattan",
+      "theater_key": "lower-manhattan",
+      "film": "Rob a Bank",
+      "time_12h": "10:30pm",
+      "time_24h": "22:30"
+    },
+    {
+      "date": "2026-11-20",
+      "theater": "Alamo Lower Manhattan",
+      "theater_key": "lower-manhattan",
+      "film": "Paper Tiger",
+      "time_12h": "11:45am",
+      "time_24h": "11:45"
+    },
+    {
+      "date": "2026-11-20",
+      "theater": "Alamo Staten Island",
+      "theater_key": "staten-island",
+      "film": "I Play Rocky",
+      "time_12h": "11:30am",
+      "time_24h": "11:30"
+    },
+    {
+      "date": "2026-11-21",
+      "theater": "Alamo Downtown Brooklyn",
+      "theater_key": "downtown-brooklyn",
+      "film": "Club Kid",
+      "time_12h": "11:30am",
+      "time_24h": "11:30"
+    },
+    {
+      "date": "2026-11-21",
+      "theater": "Alamo Downtown Brooklyn",
+      "theater_key": "downtown-brooklyn",
+      "film": "Ebenezer",
+      "time_12h": "11:45am",
+      "time_24h": "11:45"
+    },
+    {
+      "date": "2026-11-21",
+      "theater": "Alamo Downtown Brooklyn",
+      "theater_key": "downtown-brooklyn",
+      "film": "Rob a Bank",
+      "time_12h": "10:15pm",
+      "time_24h": "22:15"
+    },
+    {
+      "date": "2026-11-21",
+      "theater": "Alamo Downtown Brooklyn",
+      "theater_key": "downtown-brooklyn",
+      "film": "The Hunger Games: Sunrise on the Reaping",
+      "time_12h": "1pm",
+      "time_24h": "13:00"
+    },
+    {
+      "date": "2026-11-21",
+      "theater": "Alamo Downtown Brooklyn",
+      "theater_key": "downtown-brooklyn",
+      "film": "I Play Rocky",
+      "time_12h": "9:45pm",
+      "time_24h": "21:45"
+    },
+    {
+      "date": "2026-11-21",
+      "theater": "Alamo Downtown Brooklyn",
+      "theater_key": "downtown-brooklyn",
+      "film": "Wild Horse Nine",
+      "time_12h": "7pm",
+      "time_24h": "19:00"
+    },
+    {
+      "date": "2026-11-21",
+      "theater": "Alamo Downtown Brooklyn",
+      "theater_key": "downtown-brooklyn",
+      "film": "You Can See Everything",
+      "time_12h": "2:30pm",
+      "time_24h": "14:30"
+    },
+    {
+      "date": "2026-11-21",
+      "theater": "Alamo Lower Manhattan",
+      "theater_key": "lower-manhattan",
+      "film": "Ebenezer",
+      "time_12h": "12pm",
+      "time_24h": "12:00"
+    },
+    {
+      "date": "2026-11-21",
+      "theater": "Alamo Lower Manhattan",
+      "theater_key": "lower-manhattan",
+      "film": "I Play Rocky",
+      "time_12h": "10:15pm",
+      "time_24h": "22:15"
+    },
+    {
+      "date": "2026-11-21",
+      "theater": "Alamo Lower Manhattan",
+      "theater_key": "lower-manhattan",
+      "film": "Wild Horse Nine",
+      "time_12h": "10:45pm",
+      "time_24h": "22:45"
+    },
+    {
+      "date": "2026-11-21",
+      "theater": "Alamo Staten Island",
+      "theater_key": "staten-island",
+      "film": "Ebenezer",
+      "time_12h": "10:30am",
+      "time_24h": "10:30"
+    },
+    {
+      "date": "2026-11-21",
+      "theater": "Alamo Staten Island",
+      "theater_key": "staten-island",
+      "film": "The Hunger Games: Sunrise on the Reaping",
+      "time_12h": "3pm",
+      "time_24h": "15:00"
+    },
+    {
+      "date": "2026-11-21",
+      "theater": "Alamo Staten Island",
+      "theater_key": "staten-island",
+      "film": "Cat in Hat",
+      "time_12h": "12:15pm",
+      "time_24h": "12:15"
+    }
+  ]
+}

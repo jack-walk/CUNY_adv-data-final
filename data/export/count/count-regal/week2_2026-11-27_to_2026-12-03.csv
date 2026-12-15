@@ -1,0 +1,168 @@
+chain,theater,film,count,oc_actual,oc_required,over_under,is_violation
+Regal,Regal Atlas Park,Behemoth!,3,0,0,0,False
+Regal,Regal Atlas Park,Clayface,12,4,3,1,False
+Regal,Regal Atlas Park,Ebenezer,22,4,4,0,False
+Regal,Regal Atlas Park,Focker-in-Law,50,4,4,0,False
+Regal,Regal Atlas Park,Hexed,58,4,4,0,False
+Regal,Regal Atlas Park,Monday Mystery Movie - 11/30,1,0,0,0,False
+Regal,Regal Atlas Park,The Cat in the Hat,21,3,4,-1,True
+Regal,Regal Atlas Park,The Hunger Games: Sunrise on the Reaping,48,4,4,0,False
+Regal,Regal Atlas Park,Violent Night 2,3,0,0,0,False
+Regal,Regal Battery Park,Behemoth!,3,0,0,0,False
+Regal,Regal Battery Park,Club Kid,29,4,4,0,False
+Regal,Regal Battery Park,Ebenezer,5,0,2,-2,True
+Regal,Regal Battery Park,Focker-in-Law,43,3,4,-1,True
+Regal,Regal Battery Park,HS26: How the Grinch Stole Christmas (2000),1,0,0,0,False
+Regal,Regal Battery Park,HS26: Klaus (2019),1,0,0,0,False
+Regal,Regal Battery Park,HS26: The Grinch (2018),1,0,0,0,False
+Regal,Regal Battery Park,HS26: The Polar Express (2004),3,0,0,0,False
+Regal,Regal Battery Park,HS26: White Christmas (1954),1,0,0,0,False
+Regal,Regal Battery Park,Hershey,7,0,2,-2,True
+Regal,Regal Battery Park,Hexed,32,4,4,0,False
+Regal,Regal Battery Park,I Play Rocky,29,2,4,-2,True
+Regal,Regal Battery Park,Monday Mystery Movie - 11/30,1,0,0,0,False
+Regal,Regal Battery Park,Paper Tiger,18,1,4,-3,True
+Regal,Regal Battery Park,The Cat in the Hat,8,0,2,-2,True
+Regal,Regal Battery Park,The Hunger Games: Sunrise on the Reaping,63,4,4,0,False
+Regal,Regal Battery Park,Violent Night 2,4,0,1,-1,True
+Regal,Regal Battery Park,Wild Horse Nine,18,2,4,-2,True
+Regal,Regal Battery Park,You Can See Everything,24,2,4,-2,True
+Regal,Regal Bricktown Charleston,Behemoth!,3,0,0,0,False
+Regal,Regal Bricktown Charleston,Ebenezer,26,4,4,0,False
+Regal,Regal Bricktown Charleston,Focker-in-Law,49,4,4,0,False
+Regal,Regal Bricktown Charleston,Hershey,11,2,3,-1,True
+Regal,Regal Bricktown Charleston,Hexed,56,4,4,0,False
+Regal,Regal Bricktown Charleston,I Play Rocky,25,4,4,0,False
+Regal,Regal Bricktown Charleston,Monday Mystery Movie - 11/30,1,0,0,0,False
+Regal,Regal Bricktown Charleston,The Cat in the Hat,13,2,4,-2,True
+Regal,Regal Bricktown Charleston,The Hunger Games: Sunrise on the Reaping,52,4,4,0,False
+Regal,Regal Bricktown Charleston,Violent Night 2,4,0,1,-1,True
+Regal,Regal Concourse,Behemoth!,3,0,0,0,False
+Regal,Regal Concourse,Clayface,24,4,4,0,False
+Regal,Regal Concourse,Ebenezer,24,4,4,0,False
+Regal,Regal Concourse,Focker-in-Law,49,4,4,0,False
+Regal,Regal Concourse,HS26: How the Grinch Stole Christmas (2000),1,0,0,0,False
+Regal,Regal Concourse,HS26: Klaus (2019),1,0,0,0,False
+Regal,Regal Concourse,HS26: The Grinch (2018),1,0,0,0,False
+Regal,Regal Concourse,HS26: The Polar Express (2004),3,0,0,0,False
+Regal,Regal Concourse,HS26: White Christmas (1954),1,0,0,0,False
+Regal,Regal Concourse,Hershey,7,0,2,-2,True
+Regal,Regal Concourse,Hexed,51,4,4,0,False
+Regal,Regal Concourse,I Play Rocky,23,4,4,0,False
+Regal,Regal Concourse,Monday Mystery Movie - 11/30,1,0,0,0,False
+Regal,Regal Concourse,The Cat in the Hat,14,2,4,-2,True
+Regal,Regal Concourse,The Hunger Games: Sunrise on the Reaping,38,4,4,0,False
+Regal,Regal Concourse,Violent Night 2,3,0,0,0,False
+Regal,Regal Essex Crossing,Behemoth!,3,0,0,0,False
+Regal,Regal Essex Crossing,Club Kid,35,4,4,0,False
+Regal,Regal Essex Crossing,Elsinore,35,4,4,0,False
+Regal,Regal Essex Crossing,Focker-in-Law,49,4,4,0,False
+Regal,Regal Essex Crossing,Heated Rivalry Season One Marathon,1,0,0,0,False
+Regal,Regal Essex Crossing,Hershey,7,0,2,-2,True
+Regal,Regal Essex Crossing,Hexed,42,4,4,0,False
+Regal,Regal Essex Crossing,I Play Rocky,25,4,4,0,False
+Regal,Regal Essex Crossing,Monday Mystery Movie - 11/30,1,0,0,0,False
+Regal,Regal Essex Crossing,NMIXX (Episode 1:Zero Frontier)Finale Live Viewing,1,0,0,0,False
+Regal,Regal Essex Crossing,Paper Tiger,26,4,4,0,False
+Regal,Regal Essex Crossing,Prince 3121 Las Vegas Live,1,0,0,0,False
+Regal,Regal Essex Crossing,The Cat in the Hat,14,2,4,-2,True
+Regal,Regal Essex Crossing,The Hunger Games: Sunrise on the Reaping,87,4,4,0,False
+Regal,Regal Essex Crossing,The Only Living Pickpocket in New York,7,0,2,-2,True
+Regal,Regal Essex Crossing,Violent Night 2,4,0,1,-1,True
+Regal,Regal Essex Crossing,Wild Horse Nine,29,4,4,0,False
+Regal,Regal Essex Crossing,Wildwood,12,0,3,-3,True
+Regal,Regal Essex Crossing,You Can See Everything,27,4,4,0,False
+Regal,Regal Tangram 4DX,Ebenezer,27,4,4,0,False
+Regal,Regal Tangram 4DX,Focker-in-Law,36,5,4,1,False
+Regal,Regal Tangram 4DX,Hexed,52,4,4,0,False
+Regal,Regal Tangram 4DX,I Play Rocky,34,4,4,0,False
+Regal,Regal Tangram 4DX,Monday Mystery Movie - 11/30,1,0,0,0,False
+Regal,Regal Tangram 4DX,NMIXX (Episode 1:Zero Frontier)Finale Live Viewing,1,0,0,0,False
+Regal,Regal Tangram 4DX,The Hunger Games: Sunrise on the Reaping,63,4,4,0,False
+Regal,Regal Tangram 4DX,Violent Night 2,4,0,1,-1,True
+Regal,Regal Times Square,Behemoth!,4,0,1,-1,True
+Regal,Regal Times Square,Club Kid,34,4,4,0,False
+Regal,Regal Times Square,Ebenezer,35,4,4,0,False
+Regal,Regal Times Square,Focker-in-Law,61,4,4,0,False
+Regal,Regal Times Square,Heated Rivalry: Episodes 5 & 6,1,0,0,0,False
+Regal,Regal Times Square,Hershey,7,1,2,-1,True
+Regal,Regal Times Square,Hexed,73,5,4,1,False
+Regal,Regal Times Square,How to Rob a Bank,12,4,3,1,False
+Regal,Regal Times Square,Monday Mystery Movie - 11/30,1,0,0,0,False
+Regal,Regal Times Square,The Cat in the Hat,20,2,4,-2,True
+Regal,Regal Times Square,The Hunger Games: Sunrise on the Reaping,93,4,4,0,False
+Regal,Regal Times Square,Violent Night 2,8,0,2,-2,True
+Regal,Regal Times Square,Wild Horse Nine,34,4,4,0,False
+Regal,Regal Times Square,You Can See Everything,25,4,4,0,False
+Regal,Regal UA Kaufman Astoria RPX,Behemoth!,3,0,0,0,False
+Regal,Regal UA Kaufman Astoria RPX,Club Kid,28,4,4,0,False
+Regal,Regal UA Kaufman Astoria RPX,Ebenezer,21,4,4,0,False
+Regal,Regal UA Kaufman Astoria RPX,Focker-in-Law,61,4,4,0,False
+Regal,Regal UA Kaufman Astoria RPX,HS26: How the Grinch Stole Christmas (2000),1,0,0,0,False
+Regal,Regal UA Kaufman Astoria RPX,HS26: Klaus (2019),1,0,0,0,False
+Regal,Regal UA Kaufman Astoria RPX,HS26: The Grinch (2018),1,0,0,0,False
+Regal,Regal UA Kaufman Astoria RPX,HS26: The Polar Express (2004),3,0,0,0,False
+Regal,Regal UA Kaufman Astoria RPX,HS26: White Christmas (1954),1,0,0,0,False
+Regal,Regal UA Kaufman Astoria RPX,Hershey,7,0,2,-2,True
+Regal,Regal UA Kaufman Astoria RPX,Hexed,52,4,4,0,False
+Regal,Regal UA Kaufman Astoria RPX,I Play Rocky,31,4,4,0,False
+Regal,Regal UA Kaufman Astoria RPX,Monday Mystery Movie - 11/30,1,0,0,0,False
+Regal,Regal UA Kaufman Astoria RPX,Paper Tiger,31,4,4,0,False
+Regal,Regal UA Kaufman Astoria RPX,Prince 3121 Las Vegas Live,2,0,0,0,False
+Regal,Regal UA Kaufman Astoria RPX,The Cat in the Hat,7,0,2,-2,True
+Regal,Regal UA Kaufman Astoria RPX,The Hunger Games: Sunrise on the Reaping,86,4,4,0,False
+Regal,Regal UA Kaufman Astoria RPX,Violent Night 2,8,0,2,-2,True
+Regal,Regal UA Kaufman Astoria RPX,Wildwood,7,0,2,-2,True
+Regal,Regal UA Kaufman Astoria RPX,You Can See Everything,20,4,4,0,False
+Regal,Regal UA Midway,Behemoth!,3,0,0,0,False
+Regal,Regal UA Midway,Club Kid,24,4,4,0,False
+Regal,Regal UA Midway,Ebenezer,14,0,4,-4,True
+Regal,Regal UA Midway,Focker-in-Law,44,4,4,0,False
+Regal,Regal UA Midway,Hexed,55,4,4,0,False
+Regal,Regal UA Midway,I Play Rocky,25,4,4,0,False
+Regal,Regal UA Midway,Monday Mystery Movie - 11/30,1,0,0,0,False
+Regal,Regal UA Midway,The Cat in the Hat,13,0,4,-4,True
+Regal,Regal UA Midway,The Hunger Games: Sunrise on the Reaping,47,4,4,0,False
+Regal,Regal UA Midway,Violent Night 2,3,0,0,0,False
+Regal,Regal UA Sheepshead Bay,Behemoth!,3,0,0,0,False
+Regal,Regal UA Sheepshead Bay,Club Kid,31,4,4,0,False
+Regal,Regal UA Sheepshead Bay,Ebenezer,28,4,4,0,False
+Regal,Regal UA Sheepshead Bay,Focker-in-Law,81,9,4,5,False
+Regal,Regal UA Sheepshead Bay,HS26: How the Grinch Stole Christmas (2000),1,0,0,0,False
+Regal,Regal UA Sheepshead Bay,HS26: Klaus (2019),1,0,0,0,False
+Regal,Regal UA Sheepshead Bay,HS26: The Grinch (2018),1,0,0,0,False
+Regal,Regal UA Sheepshead Bay,HS26: The Polar Express (2004),3,0,0,0,False
+Regal,Regal UA Sheepshead Bay,HS26: White Christmas (1954),1,0,0,0,False
+Regal,Regal UA Sheepshead Bay,Hexed,48,4,4,0,False
+Regal,Regal UA Sheepshead Bay,I Play Rocky,30,4,4,0,False
+Regal,Regal UA Sheepshead Bay,Monday Mystery Movie - 11/30,1,0,0,0,False
+Regal,Regal UA Sheepshead Bay,Paper Tiger,27,4,4,0,False
+Regal,Regal UA Sheepshead Bay,Prince 3121 Las Vegas Live,1,0,0,0,False
+Regal,Regal UA Sheepshead Bay,The Cat in the Hat,27,4,4,0,False
+Regal,Regal UA Sheepshead Bay,The Hunger Games: Sunrise on the Reaping,103,4,4,0,False
+Regal,Regal UA Sheepshead Bay,Violent Night 2,8,0,2,-2,True
+Regal,Regal Union Square ScreenX 4DX,Behemoth!,7,0,2,-2,True
+Regal,Regal Union Square ScreenX 4DX,CUT26: Addams Family Values (1993),2,0,0,0,False
+Regal,Regal Union Square ScreenX 4DX,CUT26: Gremlins 2: The New Batch (1990),3,0,0,0,False
+Regal,Regal Union Square ScreenX 4DX,CUT26: Hoosiers (1986),1,0,0,0,False
+Regal,Regal Union Square ScreenX 4DX,CUT26: Three O'Clock High (1987),1,0,0,0,False
+Regal,Regal Union Square ScreenX 4DX,CUT26: Waterworld (1995),1,0,0,0,False
+Regal,Regal Union Square ScreenX 4DX,Clayface,33,4,4,0,False
+Regal,Regal Union Square ScreenX 4DX,Ebenezer,16,2,4,-2,True
+Regal,Regal Union Square ScreenX 4DX,Focker-in-Law,103,5,4,1,False
+Regal,Regal Union Square ScreenX 4DX,HS26: Elf (2003),8,0,2,-2,True
+Regal,Regal Union Square ScreenX 4DX,HS26: How the Grinch Stole Christmas (2000),1,0,0,0,False
+Regal,Regal Union Square ScreenX 4DX,HS26: Klaus (2019),2,0,0,0,False
+Regal,Regal Union Square ScreenX 4DX,HS26: Love Actually (2003),1,0,0,0,False
+Regal,Regal Union Square ScreenX 4DX,HS26: The Grinch (2018),1,0,0,0,False
+Regal,Regal Union Square ScreenX 4DX,HS26: The Polar Express (2004),3,0,0,0,False
+Regal,Regal Union Square ScreenX 4DX,HS26: White Christmas (1954),2,0,0,0,False
+Regal,Regal Union Square ScreenX 4DX,Hershey,18,0,4,-4,True
+Regal,Regal Union Square ScreenX 4DX,Hexed,54,4,4,0,False
+Regal,Regal Union Square ScreenX 4DX,I Play Rocky,32,4,4,0,False
+Regal,Regal Union Square ScreenX 4DX,NMIXX (Episode 1:Zero Frontier)Finale Live Viewing,1,0,0,0,False
+Regal,Regal Union Square ScreenX 4DX,Royal Ballet: The Nutcracker (2025),1,0,0,0,False
+Regal,Regal Union Square ScreenX 4DX,The Gallerist,2,0,0,0,False
+Regal,Regal Union Square ScreenX 4DX,The Hunger Games: Sunrise on the Reaping,159,4,4,0,False
+Regal,Regal Union Square ScreenX 4DX,Violent Night 2,10,0,3,-3,True
+Regal,Regal Union Square ScreenX 4DX,You Can See Everything,52,4,4,0,False

@@ -1,0 +1,640 @@
+date,chain,theater,film,time,duration,is_open_caption,url,theater_slug
+2026-11-20,Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,10:00,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,13:00,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,14:00,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,15:00,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,17:00,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,18:00,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,19:00,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,22:00,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,22:45,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,I Play Rocky,10:45,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,I Play Rocky,14:15,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,I Play Rocky,18:15,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,I Play Rocky,21:45,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,Paper Tiger,11:15,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,Paper Tiger,14:45,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,Paper Tiger,18:15,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,Paper Tiger,21:30,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,Elsinore,10:00,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,Elsinore,13:15,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,Elsinore,16:30,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,Elsinore,19:45,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,Elsinore,21:00,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,Ebenezer,11:45,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,Ebenezer,15:00,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,Ebenezer,18:00,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,Ebenezer,21:15,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,Club Kid,11:30,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,Club Kid,15:15,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,Club Kid,18:30,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,Club Kid,21:45,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,Godzilla Minus Zero,12:00,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,Godzilla Minus Zero,15:45,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,Godzilla Minus Zero,19:15,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,Godzilla Minus Zero,22:30,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,How to Rob a Bank,12:15,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,How to Rob a Bank,15:30,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,How to Rob a Bank,19:00,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,How to Rob a Bank,22:15,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,Wild Horse Nine,10:30,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,Wild Horse Nine,13:30,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,Wild Horse Nine,16:30,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,Wild Horse Nine,19:30,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,Wild Horse Nine,22:30,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,You Can See Everything,10:15,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,You Can See Everything,14:30,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,"You Can See Everything, sold out",18:45,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,You Can See Everything,22:45,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Downtown Brooklyn,La Bola Negra,11:00,,False,,alamo-downtown-brooklyn
+2026-11-20,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,10:00,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,10:30,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,11:30,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,14:00,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,14:30,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,15:30,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,17:30,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,18:00,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,18:30,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,18:45,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,19:30,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,22:00,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,22:30,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,22:45,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,I Play Rocky,11:45,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,I Play Rocky,15:15,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,I Play Rocky,18:45,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,I Play Rocky,22:15,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,Paper Tiger,11:45,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,Paper Tiger,15:00,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,Paper Tiger,18:15,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,Paper Tiger,21:30,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,Ebenezer,12:00,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,Ebenezer,15:15,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,Ebenezer,18:30,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,Ebenezer,21:45,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,Club Kid,12:30,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,Club Kid,15:45,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,Club Kid,19:00,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,Club Kid,22:15,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,Godzilla Minus Zero,11:15,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,Godzilla Minus Zero,14:45,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,Godzilla Minus Zero,18:15,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,Godzilla Minus Zero,21:45,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,How to Rob a Bank,12:45,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,How to Rob a Bank,16:00,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,How to Rob a Bank,19:15,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,How to Rob a Bank,22:30,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,Wild Horse Nine,13:00,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,Wild Horse Nine,16:15,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,Wild Horse Nine,19:30,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,Wild Horse Nine,22:45,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,You Can See Everything,11:30,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,You Can See Everything,15:45,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,"You Can See Everything, sold out",20:00,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,Wildwood,12:00,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,Wildwood,15:30,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,Wildwood,19:00,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,Wildwood,22:30,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,La Bola Negra,10:45,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,La Bola Negra,14:45,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,Victorian Psycho,14:30,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,Wicker,11:15,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Lower Manhattan,"The Cook, The Thief, His Wife, &amp; Her Lover",21:45,,False,,alamo-lower-manhattan
+2026-11-20,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,10:00,,False,,alamo-staten-island
+2026-11-20,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,11:00,,False,,alamo-staten-island
+2026-11-20,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,12:00,,False,,alamo-staten-island
+2026-11-20,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,14:00,,False,,alamo-staten-island
+2026-11-20,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,15:00,,False,,alamo-staten-island
+2026-11-20,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,16:00,,False,,alamo-staten-island
+2026-11-20,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,18:00,,False,,alamo-staten-island
+2026-11-20,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,19:00,,False,,alamo-staten-island
+2026-11-20,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,20:00,,False,,alamo-staten-island
+2026-11-20,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,22:00,,False,,alamo-staten-island
+2026-11-20,Alamo,Alamo Staten Island,I Play Rocky,11:30,,False,,alamo-staten-island
+2026-11-20,Alamo,Alamo Staten Island,I Play Rocky,15:00,,False,,alamo-staten-island
+2026-11-20,Alamo,Alamo Staten Island,I Play Rocky,18:15,,False,,alamo-staten-island
+2026-11-20,Alamo,Alamo Staten Island,I Play Rocky,21:30,,False,,alamo-staten-island
+2026-11-20,Alamo,Alamo Staten Island,Paper Tiger,10:00,,False,,alamo-staten-island
+2026-11-20,Alamo,Alamo Staten Island,Paper Tiger,13:00,,False,,alamo-staten-island
+2026-11-20,Alamo,Alamo Staten Island,Paper Tiger,16:00,,False,,alamo-staten-island
+2026-11-20,Alamo,Alamo Staten Island,Paper Tiger,19:00,,False,,alamo-staten-island
+2026-11-20,Alamo,Alamo Staten Island,Paper Tiger,22:00,,False,,alamo-staten-island
+2026-11-20,Alamo,Alamo Staten Island,Ebenezer,10:30,,False,,alamo-staten-island
+2026-11-20,Alamo,Alamo Staten Island,Ebenezer,13:30,,False,,alamo-staten-island
+2026-11-20,Alamo,Alamo Staten Island,Ebenezer,16:30,,False,,alamo-staten-island
+2026-11-20,Alamo,Alamo Staten Island,Ebenezer,19:30,,False,,alamo-staten-island
+2026-11-20,Alamo,Alamo Staten Island,Ebenezer,22:30,,False,,alamo-staten-island
+2026-11-20,Alamo,Alamo Staten Island,Godzilla Minus Zero,11:00,,False,,alamo-staten-island
+2026-11-20,Alamo,Alamo Staten Island,Godzilla Minus Zero,14:30,,False,,alamo-staten-island
+2026-11-20,Alamo,Alamo Staten Island,Godzilla Minus Zero,18:00,,False,,alamo-staten-island
+2026-11-20,Alamo,Alamo Staten Island,Godzilla Minus Zero,21:15,,False,,alamo-staten-island
+2026-11-20,Alamo,Alamo Staten Island,How to Rob a Bank,18:00,,False,,alamo-staten-island
+2026-11-20,Alamo,Alamo Staten Island,How to Rob a Bank,21:00,,False,,alamo-staten-island
+2026-11-20,Alamo,Alamo Staten Island,Wild Horse Nine,14:45,,False,,alamo-staten-island
+2026-11-20,Alamo,Alamo Staten Island,You Can See Everything,10:30,,False,,alamo-staten-island
+2026-11-20,Alamo,Alamo Staten Island,The Cat in the Hat (2026),12:15,,False,,alamo-staten-island
+2026-11-20,Alamo,Alamo Staten Island,The Cat in the Hat (2026),15:30,,False,,alamo-staten-island
+2026-11-20,Alamo,Alamo Staten Island,The Cat in the Hat (2026),18:30,,False,,alamo-staten-island
+2026-11-20,Alamo,Alamo Staten Island,The Cat in the Hat (2026),21:30,,False,,alamo-staten-island
+2026-11-21,Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,13:00,,False,,alamo-downtown-brooklyn
+2026-11-21,Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,14:00,,False,,alamo-downtown-brooklyn
+2026-11-21,Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,17:00,,False,,alamo-downtown-brooklyn
+2026-11-21,Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,18:00,,False,,alamo-downtown-brooklyn
+2026-11-21,Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,22:00,,False,,alamo-downtown-brooklyn
+2026-11-21,Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,22:45,,False,,alamo-downtown-brooklyn
+2026-11-21,Alamo,Alamo Downtown Brooklyn,Elsinore,13:15,,False,,alamo-downtown-brooklyn
+2026-11-21,Alamo,Alamo Downtown Brooklyn,Elsinore,16:30,,False,,alamo-downtown-brooklyn
+2026-11-21,Alamo,Alamo Downtown Brooklyn,Elsinore,19:45,,False,,alamo-downtown-brooklyn
+2026-11-21,Alamo,Alamo Downtown Brooklyn,Elsinore,21:00,,False,,alamo-downtown-brooklyn
+2026-11-21,Alamo,Alamo Downtown Brooklyn,I Play Rocky,10:45,,False,,alamo-downtown-brooklyn
+2026-11-21,Alamo,Alamo Downtown Brooklyn,I Play Rocky,14:15,,False,,alamo-downtown-brooklyn
+2026-11-21,Alamo,Alamo Downtown Brooklyn,I Play Rocky,18:15,,False,,alamo-downtown-brooklyn
+2026-11-21,Alamo,Alamo Downtown Brooklyn,I Play Rocky,21:45,,False,,alamo-downtown-brooklyn
+2026-11-21,Alamo,Alamo Downtown Brooklyn,Paper Tiger,11:15,,False,,alamo-downtown-brooklyn
+2026-11-21,Alamo,Alamo Downtown Brooklyn,Paper Tiger,14:45,,False,,alamo-downtown-brooklyn
+2026-11-21,Alamo,Alamo Downtown Brooklyn,Paper Tiger,18:15,,False,,alamo-downtown-brooklyn
+2026-11-21,Alamo,Alamo Downtown Brooklyn,Paper Tiger,22:00,,False,,alamo-downtown-brooklyn
+2026-11-21,Alamo,Alamo Downtown Brooklyn,Ebenezer,11:45,,False,,alamo-downtown-brooklyn
+2026-11-21,Alamo,Alamo Downtown Brooklyn,Ebenezer,15:00,,False,,alamo-downtown-brooklyn
+2026-11-21,Alamo,Alamo Downtown Brooklyn,Ebenezer,18:00,,False,,alamo-downtown-brooklyn
+2026-11-21,Alamo,Alamo Downtown Brooklyn,Ebenezer,21:15,,False,,alamo-downtown-brooklyn
+2026-11-21,Alamo,Alamo Downtown Brooklyn,Club Kid,11:30,,False,,alamo-downtown-brooklyn
+2026-11-21,Alamo,Alamo Downtown Brooklyn,Club Kid,14:45,,False,,alamo-downtown-brooklyn
+2026-11-21,Alamo,Alamo Downtown Brooklyn,Club Kid,15:15,,False,,alamo-downtown-brooklyn
+2026-11-21,Alamo,Alamo Downtown Brooklyn,Club Kid,18:30,,False,,alamo-downtown-brooklyn
+2026-11-21,Alamo,Alamo Downtown Brooklyn,Club Kid,21:45,,False,,alamo-downtown-brooklyn
+2026-11-21,Alamo,Alamo Downtown Brooklyn,Godzilla Minus Zero,12:00,,False,,alamo-downtown-brooklyn
+2026-11-21,Alamo,Alamo Downtown Brooklyn,Godzilla Minus Zero,15:45,,False,,alamo-downtown-brooklyn
+2026-11-21,Alamo,Alamo Downtown Brooklyn,Godzilla Minus Zero,19:15,,False,,alamo-downtown-brooklyn
+2026-11-21,Alamo,Alamo Downtown Brooklyn,Godzilla Minus Zero,22:30,,False,,alamo-downtown-brooklyn
+2026-11-21,Alamo,Alamo Downtown Brooklyn,How to Rob a Bank,12:15,,False,,alamo-downtown-brooklyn
+2026-11-21,Alamo,Alamo Downtown Brooklyn,How to Rob a Bank,15:30,,False,,alamo-downtown-brooklyn
+2026-11-21,Alamo,Alamo Downtown Brooklyn,How to Rob a Bank,19:00,,False,,alamo-downtown-brooklyn
+2026-11-21,Alamo,Alamo Downtown Brooklyn,How to Rob a Bank,22:15,,False,,alamo-downtown-brooklyn
+2026-11-21,Alamo,Alamo Downtown Brooklyn,Wild Horse Nine,12:15,,False,,alamo-downtown-brooklyn
+2026-11-21,Alamo,Alamo Downtown Brooklyn,Wild Horse Nine,16:00,,False,,alamo-downtown-brooklyn
+2026-11-21,Alamo,Alamo Downtown Brooklyn,Wild Horse Nine,19:00,,False,,alamo-downtown-brooklyn
+2026-11-21,Alamo,Alamo Downtown Brooklyn,Wild Horse Nine,23:00,,False,,alamo-downtown-brooklyn
+2026-11-21,Alamo,Alamo Downtown Brooklyn,You Can See Everything,10:15,,False,,alamo-downtown-brooklyn
+2026-11-21,Alamo,Alamo Downtown Brooklyn,"You Can See Everything, sold out",14:30,,False,,alamo-downtown-brooklyn
+2026-11-21,Alamo,Alamo Downtown Brooklyn,"You Can See Everything, sold out",18:45,,False,,alamo-downtown-brooklyn
+2026-11-21,Alamo,Alamo Downtown Brooklyn,You Can See Everything,22:45,,False,,alamo-downtown-brooklyn
+2026-11-21,Alamo,Alamo Downtown Brooklyn,The Host: 20th Anniversary,21:30,,False,,alamo-downtown-brooklyn
+2026-11-21,Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping Book Club Dress-Up Screening,11:00,,False,,alamo-downtown-brooklyn
+2026-11-21,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,10:30,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,11:30,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,14:30,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,15:30,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,18:00,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,18:30,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,18:45,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,19:30,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,22:00,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,22:30,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,22:45,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,I Play Rocky,11:45,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,I Play Rocky,15:15,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,I Play Rocky,18:45,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,I Play Rocky,22:15,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,Paper Tiger,11:45,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,Paper Tiger,15:00,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,Paper Tiger,18:15,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,Paper Tiger,21:30,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping Book Club Dress-Up Screening,14:00,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,True Stories,14:30,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,Ebenezer,12:00,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,Ebenezer,15:15,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,Ebenezer,18:30,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,Ebenezer,21:45,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,Club Kid,12:30,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,Club Kid,15:45,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,Club Kid,19:00,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,Club Kid,22:15,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,Godzilla Minus Zero,11:15,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,Godzilla Minus Zero,14:45,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,Godzilla Minus Zero,18:15,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,Godzilla Minus Zero,21:45,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,How to Rob a Bank,12:45,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,How to Rob a Bank,16:00,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,How to Rob a Bank,19:15,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,How to Rob a Bank,22:30,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,Wild Horse Nine,13:00,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,Wild Horse Nine,16:15,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,Wild Horse Nine,19:30,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,Wild Horse Nine,22:45,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,You Can See Everything,11:30,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,You Can See Everything,15:45,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,You Can See Everything,20:00,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,Wildwood,12:00,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,"Wildwood, sold out",15:30,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,Wildwood,19:00,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,Wildwood,22:30,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,La Bola Negra,10:45,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,La Bola Negra,14:45,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,Wicker,17:30,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,NOFX: 40 YEARS OF FUCKIN' UP,21:45,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Lower Manhattan,My Brother's Wedding,12:00,,False,,alamo-lower-manhattan
+2026-11-21,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,12:00,,False,,alamo-staten-island
+2026-11-21,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,14:00,,False,,alamo-staten-island
+2026-11-21,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,15:00,,False,,alamo-staten-island
+2026-11-21,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,16:00,,False,,alamo-staten-island
+2026-11-21,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,18:00,,False,,alamo-staten-island
+2026-11-21,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,20:00,,False,,alamo-staten-island
+2026-11-21,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,22:00,,False,,alamo-staten-island
+2026-11-21,Alamo,Alamo Staten Island,I Play Rocky,12:00,,False,,alamo-staten-island
+2026-11-21,Alamo,Alamo Staten Island,I Play Rocky,15:15,,False,,alamo-staten-island
+2026-11-21,Alamo,Alamo Staten Island,I Play Rocky,18:30,,False,,alamo-staten-island
+2026-11-21,Alamo,Alamo Staten Island,I Play Rocky,19:00,,False,,alamo-staten-island
+2026-11-21,Alamo,Alamo Staten Island,I Play Rocky,21:45,,False,,alamo-staten-island
+2026-11-21,Alamo,Alamo Staten Island,Paper Tiger,13:00,,False,,alamo-staten-island
+2026-11-21,Alamo,Alamo Staten Island,Paper Tiger,16:00,,False,,alamo-staten-island
+2026-11-21,Alamo,Alamo Staten Island,Paper Tiger,19:00,,False,,alamo-staten-island
+2026-11-21,Alamo,Alamo Staten Island,Paper Tiger,22:30,,False,,alamo-staten-island
+2026-11-21,Alamo,Alamo Staten Island,Ebenezer,10:30,,False,,alamo-staten-island
+2026-11-21,Alamo,Alamo Staten Island,Ebenezer,13:30,,False,,alamo-staten-island
+2026-11-21,Alamo,Alamo Staten Island,Ebenezer,16:30,,False,,alamo-staten-island
+2026-11-21,Alamo,Alamo Staten Island,Ebenezer,19:30,,False,,alamo-staten-island
+2026-11-21,Alamo,Alamo Staten Island,Ebenezer,22:30,,False,,alamo-staten-island
+2026-11-21,Alamo,Alamo Staten Island,Godzilla Minus Zero,11:00,,False,,alamo-staten-island
+2026-11-21,Alamo,Alamo Staten Island,Godzilla Minus Zero,14:30,,False,,alamo-staten-island
+2026-11-21,Alamo,Alamo Staten Island,Godzilla Minus Zero,18:00,,False,,alamo-staten-island
+2026-11-21,Alamo,Alamo Staten Island,Godzilla Minus Zero,21:30,,False,,alamo-staten-island
+2026-11-21,Alamo,Alamo Staten Island,How to Rob a Bank,18:00,,False,,alamo-staten-island
+2026-11-21,Alamo,Alamo Staten Island,How to Rob a Bank,21:15,,False,,alamo-staten-island
+2026-11-21,Alamo,Alamo Staten Island,Wild Horse Nine,14:45,,False,,alamo-staten-island
+2026-11-21,Alamo,Alamo Staten Island,You Can See Everything,10:30,,False,,alamo-staten-island
+2026-11-21,Alamo,Alamo Staten Island,The Cat in the Hat (2026),12:15,,False,,alamo-staten-island
+2026-11-21,Alamo,Alamo Staten Island,The Cat in the Hat (2026),15:30,,False,,alamo-staten-island
+2026-11-21,Alamo,Alamo Staten Island,The Cat in the Hat (2026),18:30,,False,,alamo-staten-island
+2026-11-21,Alamo,Alamo Staten Island,The Cat in the Hat (2026),22:00,,False,,alamo-staten-island
+2026-11-21,Alamo,Alamo Staten Island,NOFX: 40 YEARS OF FUCKIN' UP,21:30,,False,,alamo-staten-island
+2026-11-21,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping Book Club Dress-Up Screening,11:00,,False,,alamo-staten-island
+2026-11-22,Alamo,Alamo Downtown Brooklyn,Pearl,19:15,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,Club Kid,11:30,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,Club Kid,15:15,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,Club Kid,18:30,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,Club Kid,21:45,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,Ebenezer,11:45,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,Ebenezer,15:00,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,Ebenezer,18:00,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,Ebenezer,21:15,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,Elsinore,10:30,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,Elsinore,13:30,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,Elsinore,16:45,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,Elsinore,19:45,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,Elsinore,21:00,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,Godzilla Minus Zero,12:00,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,Godzilla Minus Zero,15:45,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,Godzilla Minus Zero,19:15,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,Godzilla Minus Zero,22:30,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,How to Rob a Bank,12:15,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,How to Rob a Bank,15:30,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,How to Rob a Bank,19:00,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,How to Rob a Bank,22:15,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,I Play Rocky,10:45,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,I Play Rocky,14:15,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,I Play Rocky,18:15,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,I Play Rocky,21:45,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,La Bola Negra,11:00,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,Paper Tiger,11:15,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,Paper Tiger,14:45,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,Paper Tiger,18:15,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,Paper Tiger,21:30,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,10:00,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,13:00,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,14:00,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,15:00,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,17:00,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,18:00,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,22:00,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,22:45,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,Victorian Psycho,22:00,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,Wild Horse Nine,10:30,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,Wild Horse Nine,13:30,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,Wild Horse Nine,16:30,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,Wild Horse Nine,19:30,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,Wild Horse Nine,22:30,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,You Can See Everything,10:15,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,You Can See Everything,14:30,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,You Can See Everything,18:45,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Downtown Brooklyn,You Can See Everything,22:45,,False,,alamo-downtown-brooklyn
+2026-11-22,Alamo,Alamo Lower Manhattan,Pearl,19:00,,False,,alamo-lower-manhattan
+2026-11-22,Alamo,Alamo Lower Manhattan,Ebenezer,10:30,,False,,alamo-lower-manhattan
+2026-11-22,Alamo,Alamo Lower Manhattan,Ebenezer,13:30,,False,,alamo-lower-manhattan
+2026-11-22,Alamo,Alamo Lower Manhattan,Ebenezer,16:30,,False,,alamo-lower-manhattan
+2026-11-22,Alamo,Alamo Lower Manhattan,Ebenezer,19:30,,False,,alamo-lower-manhattan
+2026-11-22,Alamo,Alamo Lower Manhattan,Ebenezer,22:00,,False,,alamo-lower-manhattan
+2026-11-22,Alamo,Alamo Lower Manhattan,Godzilla Minus Zero,11:00,,False,,alamo-lower-manhattan
+2026-11-22,Alamo,Alamo Lower Manhattan,Godzilla Minus Zero,14:30,,False,,alamo-lower-manhattan
+2026-11-22,Alamo,Alamo Lower Manhattan,Godzilla Minus Zero,18:00,,False,,alamo-lower-manhattan
+2026-11-22,Alamo,Alamo Lower Manhattan,Godzilla Minus Zero,21:30,,False,,alamo-lower-manhattan
+2026-11-22,Alamo,Alamo Lower Manhattan,How to Rob a Bank,18:00,,False,,alamo-lower-manhattan
+2026-11-22,Alamo,Alamo Lower Manhattan,How to Rob a Bank,21:00,,False,,alamo-lower-manhattan
+2026-11-22,Alamo,Alamo Lower Manhattan,How to Rob a Bank,22:30,,False,,alamo-lower-manhattan
+2026-11-22,Alamo,Alamo Lower Manhattan,I Play Rocky,12:30,,False,,alamo-lower-manhattan
+2026-11-22,Alamo,Alamo Lower Manhattan,I Play Rocky,15:45,,False,,alamo-lower-manhattan
+2026-11-22,Alamo,Alamo Lower Manhattan,I Play Rocky,19:00,,False,,alamo-lower-manhattan
+2026-11-22,Alamo,Alamo Lower Manhattan,I Play Rocky,22:30,,False,,alamo-lower-manhattan
+2026-11-22,Alamo,Alamo Lower Manhattan,Paper Tiger,12:00,,False,,alamo-lower-manhattan
+2026-11-22,Alamo,Alamo Lower Manhattan,Paper Tiger,15:00,,False,,alamo-lower-manhattan
+2026-11-22,Alamo,Alamo Lower Manhattan,Paper Tiger,18:00,,False,,alamo-lower-manhattan
+2026-11-22,Alamo,Alamo Lower Manhattan,Paper Tiger,21:00,,False,,alamo-lower-manhattan
+2026-11-22,Alamo,Alamo Lower Manhattan,The Cat in the Hat (2026),12:30,,False,,alamo-lower-manhattan
+2026-11-22,Alamo,Alamo Lower Manhattan,The Cat in the Hat (2026),15:30,,False,,alamo-lower-manhattan
+2026-11-22,Alamo,Alamo Lower Manhattan,The Cat in the Hat (2026),18:30,,False,,alamo-lower-manhattan
+2026-11-22,Alamo,Alamo Lower Manhattan,The Cat in the Hat (2026),21:30,,False,,alamo-lower-manhattan
+2026-11-22,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,10:15,,False,,alamo-lower-manhattan
+2026-11-22,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,11:00,,False,,alamo-lower-manhattan
+2026-11-22,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,12:00,,False,,alamo-lower-manhattan
+2026-11-22,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,14:00,,False,,alamo-lower-manhattan
+2026-11-22,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,15:00,,False,,alamo-lower-manhattan
+2026-11-22,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,16:00,,False,,alamo-lower-manhattan
+2026-11-22,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,18:00,,False,,alamo-lower-manhattan
+2026-11-22,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,20:00,,False,,alamo-lower-manhattan
+2026-11-22,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,22:00,,False,,alamo-lower-manhattan
+2026-11-22,Alamo,Alamo Lower Manhattan,Wild Horse Nine,14:45,,False,,alamo-lower-manhattan
+2026-11-22,Alamo,Alamo Lower Manhattan,You Can See Everything,10:30,,False,,alamo-lower-manhattan
+2026-11-22,Alamo,Alamo Staten Island,Pearl,19:00,,False,,alamo-staten-island
+2026-11-22,Alamo,Alamo Staten Island,Ebenezer,10:30,,False,,alamo-staten-island
+2026-11-22,Alamo,Alamo Staten Island,Ebenezer,13:30,,False,,alamo-staten-island
+2026-11-22,Alamo,Alamo Staten Island,Ebenezer,16:30,,False,,alamo-staten-island
+2026-11-22,Alamo,Alamo Staten Island,Ebenezer,19:30,,False,,alamo-staten-island
+2026-11-22,Alamo,Alamo Staten Island,Ebenezer,22:00,,False,,alamo-staten-island
+2026-11-22,Alamo,Alamo Staten Island,Godzilla Minus Zero,11:00,,False,,alamo-staten-island
+2026-11-22,Alamo,Alamo Staten Island,Godzilla Minus Zero,14:30,,False,,alamo-staten-island
+2026-11-22,Alamo,Alamo Staten Island,Godzilla Minus Zero,18:00,,False,,alamo-staten-island
+2026-11-22,Alamo,Alamo Staten Island,Godzilla Minus Zero,21:30,,False,,alamo-staten-island
+2026-11-22,Alamo,Alamo Staten Island,How to Rob a Bank,18:00,,False,,alamo-staten-island
+2026-11-22,Alamo,Alamo Staten Island,How to Rob a Bank,21:00,,False,,alamo-staten-island
+2026-11-22,Alamo,Alamo Staten Island,How to Rob a Bank,22:30,,False,,alamo-staten-island
+2026-11-22,Alamo,Alamo Staten Island,I Play Rocky,12:30,,False,,alamo-staten-island
+2026-11-22,Alamo,Alamo Staten Island,I Play Rocky,15:45,,False,,alamo-staten-island
+2026-11-22,Alamo,Alamo Staten Island,I Play Rocky,19:00,,False,,alamo-staten-island
+2026-11-22,Alamo,Alamo Staten Island,I Play Rocky,22:30,,False,,alamo-staten-island
+2026-11-22,Alamo,Alamo Staten Island,Paper Tiger,12:00,,False,,alamo-staten-island
+2026-11-22,Alamo,Alamo Staten Island,Paper Tiger,15:00,,False,,alamo-staten-island
+2026-11-22,Alamo,Alamo Staten Island,Paper Tiger,18:00,,False,,alamo-staten-island
+2026-11-22,Alamo,Alamo Staten Island,Paper Tiger,21:00,,False,,alamo-staten-island
+2026-11-22,Alamo,Alamo Staten Island,The Cat in the Hat (2026),12:30,,False,,alamo-staten-island
+2026-11-22,Alamo,Alamo Staten Island,The Cat in the Hat (2026),15:30,,False,,alamo-staten-island
+2026-11-22,Alamo,Alamo Staten Island,The Cat in the Hat (2026),18:30,,False,,alamo-staten-island
+2026-11-22,Alamo,Alamo Staten Island,The Cat in the Hat (2026),21:30,,False,,alamo-staten-island
+2026-11-22,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,10:15,,False,,alamo-staten-island
+2026-11-22,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,11:00,,False,,alamo-staten-island
+2026-11-22,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,12:00,,False,,alamo-staten-island
+2026-11-22,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,14:00,,False,,alamo-staten-island
+2026-11-22,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,15:00,,False,,alamo-staten-island
+2026-11-22,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,16:00,,False,,alamo-staten-island
+2026-11-22,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,18:00,,False,,alamo-staten-island
+2026-11-22,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,20:00,,False,,alamo-staten-island
+2026-11-22,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,22:00,,False,,alamo-staten-island
+2026-11-22,Alamo,Alamo Staten Island,Wild Horse Nine,14:45,,False,,alamo-staten-island
+2026-11-22,Alamo,Alamo Staten Island,You Can See Everything,10:30,,False,,alamo-staten-island
+2026-11-23,Alamo,Alamo Downtown Brooklyn,Club Kid,11:30,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,Club Kid,15:15,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,Club Kid,18:30,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,Club Kid,21:45,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,Ebenezer,11:45,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,Ebenezer,15:00,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,Ebenezer,18:00,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,Ebenezer,21:00,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,Elsinore,10:30,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,Elsinore,13:30,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,Elsinore,16:30,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,Elsinore,20:00,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,Elsinore,23:00,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,Godzilla Minus Zero,12:00,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,Godzilla Minus Zero,15:45,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,Godzilla Minus Zero,19:15,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,Godzilla Minus Zero,22:30,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,How to Rob a Bank,12:15,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,How to Rob a Bank,15:30,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,How to Rob a Bank,19:00,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,How to Rob a Bank,22:15,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,I Play Rocky,10:45,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,I Play Rocky,14:15,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,I Play Rocky,18:15,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,I Play Rocky,21:30,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,La Bola Negra,11:00,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,Paper Tiger,12:15,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,Paper Tiger,15:45,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,Paper Tiger,18:15,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,Paper Tiger,21:15,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,Point Blank (1967),18:45,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,The Lord of the Rings: The Rings of Power,19:45,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,"The Cook, The Thief, His Wife, &amp; Her Lover",21:45,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,The Host: 20th Anniversary,19:30,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,10:00,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,12:00,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,14:00,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,14:45,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,16:00,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,18:00,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,22:00,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,22:30,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,Wild Horse Nine,11:15,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,Wild Horse Nine,15:00,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,Wild Horse Nine,18:45,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,Wild Horse Nine,22:45,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,You Can See Everything,10:15,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,You Can See Everything,14:30,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Downtown Brooklyn,You Can See Everything,22:00,,False,,alamo-downtown-brooklyn
+2026-11-23,Alamo,Alamo Lower Manhattan,Club Kid,12:00,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,Club Kid,15:15,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,Club Kid,18:30,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,Club Kid,21:45,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,Crushed,22:00,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,Ebenezer,12:00,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,Ebenezer,15:15,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,Ebenezer,18:30,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,Ebenezer,21:45,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,Godzilla Minus Zero,11:15,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,Godzilla Minus Zero,14:45,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,Godzilla Minus Zero,18:15,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,Godzilla Minus Zero,21:45,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,How to Rob a Bank,12:45,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,How to Rob a Bank,16:00,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,How to Rob a Bank,19:15,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,How to Rob a Bank,22:30,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,I Play Rocky,12:00,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,I Play Rocky,15:30,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,I Play Rocky,19:00,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,I Play Rocky,22:30,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,La Bola Negra,10:45,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,La Bola Negra,14:45,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,In Transit,19:00,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,In Transit,19:15,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,Paper Tiger,11:45,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,Paper Tiger,15:00,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,Paper Tiger,18:15,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,Paper Tiger,21:30,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,Point Blank (1967),19:30,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,10:00,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,10:30,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,11:30,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,14:00,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,14:30,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,15:30,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,18:00,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,19:30,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,22:15,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,Victorian Psycho,22:15,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,Wicker,12:30,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,Wicker,15:45,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,Wild Horse Nine,13:00,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,Wild Horse Nine,16:15,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,Wild Horse Nine,19:30,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,Wild Horse Nine,22:45,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,Wildwood,11:00,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,Wildwood,14:30,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,Wildwood,18:00,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,Wildwood,21:30,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,You Can See Everything,10:45,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,You Can See Everything,15:00,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Lower Manhattan,You Can See Everything,18:45,,False,,alamo-lower-manhattan
+2026-11-23,Alamo,Alamo Staten Island,Doctor Who: The Satan Pit,19:00,,False,,alamo-staten-island
+2026-11-23,Alamo,Alamo Staten Island,Ebenezer,11:00,,False,,alamo-staten-island
+2026-11-23,Alamo,Alamo Staten Island,Ebenezer,15:00,,False,,alamo-staten-island
+2026-11-23,Alamo,Alamo Staten Island,Ebenezer,18:30,,False,,alamo-staten-island
+2026-11-23,Alamo,Alamo Staten Island,Ebenezer,21:45,,False,,alamo-staten-island
+2026-11-23,Alamo,Alamo Staten Island,Godzilla Minus Zero,11:15,,False,,alamo-staten-island
+2026-11-23,Alamo,Alamo Staten Island,Godzilla Minus Zero,14:45,,False,,alamo-staten-island
+2026-11-23,Alamo,Alamo Staten Island,Godzilla Minus Zero,18:00,,False,,alamo-staten-island
+2026-11-23,Alamo,Alamo Staten Island,Godzilla Minus Zero,21:30,,False,,alamo-staten-island
+2026-11-23,Alamo,Alamo Staten Island,How to Rob a Bank,19:30,,False,,alamo-staten-island
+2026-11-23,Alamo,Alamo Staten Island,How to Rob a Bank,22:30,,False,,alamo-staten-island
+2026-11-23,Alamo,Alamo Staten Island,I Play Rocky,12:45,,False,,alamo-staten-island
+2026-11-23,Alamo,Alamo Staten Island,I Play Rocky,15:00,,False,,alamo-staten-island
+2026-11-23,Alamo,Alamo Staten Island,I Play Rocky,16:00,,False,,alamo-staten-island
+2026-11-23,Alamo,Alamo Staten Island,I Play Rocky,19:15,,False,,alamo-staten-island
+2026-11-23,Alamo,Alamo Staten Island,I Play Rocky,22:30,,False,,alamo-staten-island
+2026-11-23,Alamo,Alamo Staten Island,Paper Tiger,11:45,,False,,alamo-staten-island
+2026-11-23,Alamo,Alamo Staten Island,Paper Tiger,14:45,,False,,alamo-staten-island
+2026-11-23,Alamo,Alamo Staten Island,Paper Tiger,18:00,,False,,alamo-staten-island
+2026-11-23,Alamo,Alamo Staten Island,Paper Tiger,22:00,,False,,alamo-staten-island
+2026-11-23,Alamo,Alamo Staten Island,The Cat in the Hat (2026),11:30,,False,,alamo-staten-island
+2026-11-23,Alamo,Alamo Staten Island,The Cat in the Hat (2026),15:30,,False,,alamo-staten-island
+2026-11-23,Alamo,Alamo Staten Island,The Cat in the Hat (2026),18:30,,False,,alamo-staten-island
+2026-11-23,Alamo,Alamo Staten Island,The Cat in the Hat (2026),21:30,,False,,alamo-staten-island
+2026-11-23,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,11:00,,False,,alamo-staten-island
+2026-11-23,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,11:30,,False,,alamo-staten-island
+2026-11-23,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,12:00,,False,,alamo-staten-island
+2026-11-23,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,14:00,,False,,alamo-staten-island
+2026-11-23,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,16:00,,False,,alamo-staten-island
+2026-11-23,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,18:00,,False,,alamo-staten-island
+2026-11-23,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,20:00,,False,,alamo-staten-island
+2026-11-23,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,21:00,,False,,alamo-staten-island
+2026-11-23,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,22:00,,False,,alamo-staten-island
+2026-11-23,Alamo,Alamo Staten Island,Wild Horse Nine,16:30,,False,,alamo-staten-island
+2026-11-23,Alamo,Alamo Staten Island,You Can See Everything,12:30,,False,,alamo-staten-island
+2026-11-24,Alamo,Alamo Downtown Brooklyn,Bitter Christmas,16:00,,False,,alamo-downtown-brooklyn
+2026-11-24,Alamo,Alamo Downtown Brooklyn,Bitter Christmas,19:15,,False,,alamo-downtown-brooklyn
+2026-11-24,Alamo,Alamo Downtown Brooklyn,Bitter Christmas,22:15,,False,,alamo-downtown-brooklyn
+2026-11-24,Alamo,Alamo Downtown Brooklyn,Club Kid,12:30,,False,,alamo-downtown-brooklyn
+2026-11-24,Alamo,Alamo Downtown Brooklyn,Club Kid,16:00,,False,,alamo-downtown-brooklyn
+2026-11-24,Alamo,Alamo Downtown Brooklyn,Club Kid,19:30,,False,,alamo-downtown-brooklyn
+2026-11-24,Alamo,Alamo Downtown Brooklyn,Club Kid,22:45,,False,,alamo-downtown-brooklyn
+2026-11-24,Alamo,Alamo Downtown Brooklyn,Ebenezer,11:45,,False,,alamo-downtown-brooklyn
+2026-11-24,Alamo,Alamo Downtown Brooklyn,Ebenezer,14:45,,False,,alamo-downtown-brooklyn
+2026-11-24,Alamo,Alamo Downtown Brooklyn,Ebenezer,20:45,,False,,alamo-downtown-brooklyn
+2026-11-24,Alamo,Alamo Downtown Brooklyn,Elsinore,12:45,,False,,alamo-downtown-brooklyn
+2026-11-24,Alamo,Alamo Downtown Brooklyn,Elsinore,15:45,,False,,alamo-downtown-brooklyn
+2026-11-24,Alamo,Alamo Downtown Brooklyn,Elsinore,18:45,,False,,alamo-downtown-brooklyn
+2026-11-24,Alamo,Alamo Downtown Brooklyn,Elsinore,21:45,,False,,alamo-downtown-brooklyn
+2026-11-24,Alamo,Alamo Downtown Brooklyn,Godzilla Minus Zero,22:30,,False,,alamo-downtown-brooklyn
+2026-11-24,Alamo,Alamo Downtown Brooklyn,Hexed,15:00,,False,,alamo-downtown-brooklyn
+2026-11-24,Alamo,Alamo Downtown Brooklyn,Hexed,15:30,,False,,alamo-downtown-brooklyn
+2026-11-24,Alamo,Alamo Downtown Brooklyn,Hexed,17:45,,False,,alamo-downtown-brooklyn
+2026-11-24,Alamo,Alamo Downtown Brooklyn,Hexed,18:30,,False,,alamo-downtown-brooklyn
+2026-11-24,Alamo,Alamo Downtown Brooklyn,Hexed,21:15,,False,,alamo-downtown-brooklyn
+2026-11-24,Alamo,Alamo Downtown Brooklyn,How to Rob a Bank,11:30,,False,,alamo-downtown-brooklyn
+2026-11-24,Alamo,Alamo Downtown Brooklyn,I Play Rocky,11:30,,False,,alamo-downtown-brooklyn
+2026-11-24,Alamo,Alamo Downtown Brooklyn,I Play Rocky,15:00,,False,,alamo-downtown-brooklyn
+2026-11-24,Alamo,Alamo Downtown Brooklyn,I Play Rocky,18:30,,False,,alamo-downtown-brooklyn
+2026-11-24,Alamo,Alamo Downtown Brooklyn,I Play Rocky,21:45,,False,,alamo-downtown-brooklyn
+2026-11-24,Alamo,Alamo Downtown Brooklyn,Paper Tiger,12:00,,False,,alamo-downtown-brooklyn
+2026-11-24,Alamo,Alamo Downtown Brooklyn,Paper Tiger,15:15,,False,,alamo-downtown-brooklyn
+2026-11-24,Alamo,Alamo Downtown Brooklyn,Paper Tiger,19:00,,False,,alamo-downtown-brooklyn
+2026-11-24,Alamo,Alamo Downtown Brooklyn,Paper Tiger,22:15,,False,,alamo-downtown-brooklyn
+2026-11-24,Alamo,Alamo Downtown Brooklyn,The Texas Chainsaw Massacre Part 2,21:30,,False,,alamo-downtown-brooklyn
+2026-11-24,Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,11:00,,False,,alamo-downtown-brooklyn
+2026-11-24,Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,12:15,,False,,alamo-downtown-brooklyn
+2026-11-24,Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,13:00,,False,,alamo-downtown-brooklyn
+2026-11-24,Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,16:15,,False,,alamo-downtown-brooklyn
+2026-11-24,Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,17:00,,False,,alamo-downtown-brooklyn
+2026-11-24,Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,17:30,,False,,alamo-downtown-brooklyn
+2026-11-24,Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,18:00,,False,,alamo-downtown-brooklyn
+2026-11-24,Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,20:15,,False,,alamo-downtown-brooklyn
+2026-11-24,Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,21:00,,False,,alamo-downtown-brooklyn
+2026-11-24,Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,22:00,,False,,alamo-downtown-brooklyn
+2026-11-24,Alamo,Alamo Downtown Brooklyn,Wild Horse Nine,14:30,,False,,alamo-downtown-brooklyn
+2026-11-24,Alamo,Alamo Downtown Brooklyn,You Can See Everything,11:15,,False,,alamo-downtown-brooklyn
+2026-11-24,Alamo,Alamo Downtown Brooklyn,You Can See Everything,13:15,,False,,alamo-downtown-brooklyn
+2026-11-24,Alamo,Alamo Downtown Brooklyn,You Can See Everything,18:15,,False,,alamo-downtown-brooklyn
+2026-11-24,Alamo,Alamo Lower Manhattan,Club Kid,16:30,,False,,alamo-lower-manhattan
+2026-11-24,Alamo,Alamo Lower Manhattan,Club Kid,19:45,,False,,alamo-lower-manhattan
+2026-11-24,Alamo,Alamo Lower Manhattan,Club Kid,22:15,,False,,alamo-lower-manhattan
+2026-11-24,Alamo,Alamo Lower Manhattan,Ebenezer,11:30,,False,,alamo-lower-manhattan
+2026-11-24,Alamo,Alamo Lower Manhattan,Ebenezer,14:30,,False,,alamo-lower-manhattan
+2026-11-24,Alamo,Alamo Lower Manhattan,Ebenezer,18:00,,False,,alamo-lower-manhattan
+2026-11-24,Alamo,Alamo Lower Manhattan,Ebenezer,21:00,,False,,alamo-lower-manhattan
+2026-11-24,Alamo,Alamo Lower Manhattan,Godzilla Minus Zero,13:00,,False,,alamo-lower-manhattan
+2026-11-24,Alamo,Alamo Lower Manhattan,Hexed,15:00,,False,,alamo-lower-manhattan
+2026-11-24,Alamo,Alamo Lower Manhattan,Hexed,18:30,,False,,alamo-lower-manhattan
+2026-11-24,Alamo,Alamo Lower Manhattan,Hexed,21:30,,False,,alamo-lower-manhattan
+2026-11-24,Alamo,Alamo Lower Manhattan,I Play Rocky,12:30,,False,,alamo-lower-manhattan
+2026-11-24,Alamo,Alamo Lower Manhattan,I Play Rocky,15:00,,False,,alamo-lower-manhattan
+2026-11-24,Alamo,Alamo Lower Manhattan,I Play Rocky,19:00,,False,,alamo-lower-manhattan
+2026-11-24,Alamo,Alamo Lower Manhattan,I Play Rocky,21:30,,False,,alamo-lower-manhattan
+2026-11-24,Alamo,Alamo Lower Manhattan,Paper Tiger,12:00,,False,,alamo-lower-manhattan
+2026-11-24,Alamo,Alamo Lower Manhattan,Paper Tiger,15:45,,False,,alamo-lower-manhattan
+2026-11-24,Alamo,Alamo Lower Manhattan,Paper Tiger,18:30,,False,,alamo-lower-manhattan
+2026-11-24,Alamo,Alamo Lower Manhattan,Paper Tiger,22:15,,False,,alamo-lower-manhattan
+2026-11-24,Alamo,Alamo Lower Manhattan,The Cat in the Hat (2026),11:15,,False,,alamo-lower-manhattan
+2026-11-24,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,11:00,,False,,alamo-lower-manhattan
+2026-11-24,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,11:30,,False,,alamo-lower-manhattan
+2026-11-24,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,12:00,,False,,alamo-lower-manhattan
+2026-11-24,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,13:00,,False,,alamo-lower-manhattan
+2026-11-24,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,14:30,,False,,alamo-lower-manhattan
+2026-11-24,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,15:30,,False,,alamo-lower-manhattan
+2026-11-24,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,16:00,,False,,alamo-lower-manhattan
+2026-11-24,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,17:00,,False,,alamo-lower-manhattan
+2026-11-24,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,18:00,,False,,alamo-lower-manhattan
+2026-11-24,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,20:00,,False,,alamo-lower-manhattan
+2026-11-24,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,21:00,,False,,alamo-lower-manhattan
+2026-11-24,Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,22:00,,False,,alamo-lower-manhattan
+2026-11-24,Alamo,Alamo Lower Manhattan,True Stories,19:30,,False,,alamo-lower-manhattan
+2026-11-24,Alamo,Alamo Staten Island,Club Kid,16:30,,False,,alamo-staten-island
+2026-11-24,Alamo,Alamo Staten Island,Club Kid,19:45,,False,,alamo-staten-island
+2026-11-24,Alamo,Alamo Staten Island,Club Kid,22:15,,False,,alamo-staten-island
+2026-11-24,Alamo,Alamo Staten Island,Ebenezer,11:30,,False,,alamo-staten-island
+2026-11-24,Alamo,Alamo Staten Island,Ebenezer,14:30,,False,,alamo-staten-island
+2026-11-24,Alamo,Alamo Staten Island,Ebenezer,18:00,,False,,alamo-staten-island
+2026-11-24,Alamo,Alamo Staten Island,Ebenezer,21:00,,False,,alamo-staten-island
+2026-11-24,Alamo,Alamo Staten Island,Godzilla Minus Zero,13:00,,False,,alamo-staten-island
+2026-11-24,Alamo,Alamo Staten Island,Hexed,15:00,,False,,alamo-staten-island
+2026-11-24,Alamo,Alamo Staten Island,Hexed,18:30,,False,,alamo-staten-island
+2026-11-24,Alamo,Alamo Staten Island,Hexed,21:30,,False,,alamo-staten-island
+2026-11-24,Alamo,Alamo Staten Island,I Play Rocky,12:30,,False,,alamo-staten-island
+2026-11-24,Alamo,Alamo Staten Island,I Play Rocky,15:00,,False,,alamo-staten-island
+2026-11-24,Alamo,Alamo Staten Island,I Play Rocky,19:00,,False,,alamo-staten-island
+2026-11-24,Alamo,Alamo Staten Island,I Play Rocky,21:30,,False,,alamo-staten-island
+2026-11-24,Alamo,Alamo Staten Island,Paper Tiger,12:00,,False,,alamo-staten-island
+2026-11-24,Alamo,Alamo Staten Island,Paper Tiger,15:45,,False,,alamo-staten-island
+2026-11-24,Alamo,Alamo Staten Island,Paper Tiger,18:30,,False,,alamo-staten-island
+2026-11-24,Alamo,Alamo Staten Island,Paper Tiger,22:15,,False,,alamo-staten-island
+2026-11-24,Alamo,Alamo Staten Island,The Cat in the Hat (2026),11:15,,False,,alamo-staten-island
+2026-11-24,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,11:00,,False,,alamo-staten-island
+2026-11-24,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,11:30,,False,,alamo-staten-island
+2026-11-24,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,12:00,,False,,alamo-staten-island
+2026-11-24,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,13:00,,False,,alamo-staten-island
+2026-11-24,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,14:30,,False,,alamo-staten-island
+2026-11-24,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,15:30,,False,,alamo-staten-island
+2026-11-24,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,16:00,,False,,alamo-staten-island
+2026-11-24,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,17:00,,False,,alamo-staten-island
+2026-11-24,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,18:00,,False,,alamo-staten-island
+2026-11-24,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,20:00,,False,,alamo-staten-island
+2026-11-24,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,21:00,,False,,alamo-staten-island
+2026-11-24,Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,22:00,,False,,alamo-staten-island
+2026-11-24,Alamo,Alamo Staten Island,True Stories,19:30,,False,,alamo-staten-island

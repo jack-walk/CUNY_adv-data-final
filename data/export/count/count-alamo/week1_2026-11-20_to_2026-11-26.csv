@@ -1,0 +1,72 @@
+chain,theater,film,count,oc_actual,oc_required,over_under,is_violation
+Alamo,Alamo Downtown Brooklyn,Bitter Christmas,12,0,3,-3,True
+Alamo,Alamo Downtown Brooklyn,Club Kid,28,2,4,-2,True
+Alamo,Alamo Downtown Brooklyn,Ebenezer,21,2,4,-2,True
+Alamo,Alamo Downtown Brooklyn,Elsinore,32,1,4,-3,True
+Alamo,Alamo Downtown Brooklyn,Focker In Law,11,0,3,-3,True
+Alamo,Alamo Downtown Brooklyn,Hexed,16,0,4,-4,True
+Alamo,Alamo Downtown Brooklyn,How to Rob a Bank,17,1,4,-3,True
+Alamo,Alamo Downtown Brooklyn,I Play Rocky,27,1,4,-3,True
+Alamo,Alamo Downtown Brooklyn,La Bola Negra,3,0,0,0,False
+Alamo,Alamo Downtown Brooklyn,Paper Tiger,27,1,4,-3,True
+Alamo,Alamo Downtown Brooklyn,Pearl,1,0,0,0,False
+Alamo,Alamo Downtown Brooklyn,Planes Trains Automobiles,1,0,0,0,False
+Alamo,Alamo Downtown Brooklyn,Point Blank (1967),1,0,0,0,False
+Alamo,Alamo Downtown Brooklyn,"The Cook, The Thief, His Wife, &amp; Her Lover",1,0,0,0,False
+Alamo,Alamo Downtown Brooklyn,The Host: 20th Anniversary,2,0,0,0,False
+Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,62,2,4,-2,True
+Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping Book Club Dress-Up Screening,1,0,0,0,False
+Alamo,Alamo Downtown Brooklyn,The Lord of the Rings: The Rings of Power,1,0,0,0,False
+Alamo,Alamo Downtown Brooklyn,The Room A Tribute,1,0,0,0,False
+Alamo,Alamo Downtown Brooklyn,The Texas Chainsaw Massacre Part 2,1,0,0,0,False
+Alamo,Alamo Downtown Brooklyn,Victorian Psycho,1,0,0,0,False
+Alamo,Alamo Downtown Brooklyn,Weird Wednesday Billy Lynns Long Halftime Walk,1,0,0,0,False
+Alamo,Alamo Downtown Brooklyn,Wild Horse Nine,21,1,4,-3,True
+Alamo,Alamo Downtown Brooklyn,You Can See Everything,21,1,4,-3,True
+Alamo,Alamo Lower Manhattan,Club Kid,22,0,4,-4,True
+Alamo,Alamo Lower Manhattan,Crushed,1,0,0,0,False
+Alamo,Alamo Lower Manhattan,Ebenezer,28,1,4,-3,True
+Alamo,Alamo Lower Manhattan,Focker In Law,8,0,2,-2,True
+Alamo,Alamo Lower Manhattan,Hexed,12,0,3,-3,True
+Alamo,Alamo Lower Manhattan,How to Rob a Bank,15,1,4,-3,True
+Alamo,Alamo Lower Manhattan,I Play Rocky,28,1,4,-3,True
+Alamo,Alamo Lower Manhattan,In Transit,2,0,0,0,False
+Alamo,Alamo Lower Manhattan,La Bola Negra,6,0,2,-2,True
+Alamo,Alamo Lower Manhattan,My Brother's Wedding,1,0,0,0,False
+Alamo,Alamo Lower Manhattan,NOFX: 40 YEARS OF FUCKIN' UP,1,0,0,0,False
+Alamo,Alamo Lower Manhattan,Paper Tiger,27,1,4,-3,True
+Alamo,Alamo Lower Manhattan,Pearl,1,0,0,0,False
+Alamo,Alamo Lower Manhattan,Planes Trains Automobiles,1,0,0,0,False
+Alamo,Alamo Lower Manhattan,Point Blank (1967),1,0,0,0,False
+Alamo,Alamo Lower Manhattan,Queer Film Theory 101 Point Blank 1967,1,0,0,0,False
+Alamo,Alamo Lower Manhattan,The Cat in the Hat (2026),5,0,2,-2,True
+Alamo,Alamo Lower Manhattan,"The Cook, The Thief, His Wife, &amp; Her Lover",1,0,0,0,False
+Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,68,1,4,-3,True
+Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping Book Club Dress-Up Screening,1,0,0,0,False
+Alamo,Alamo Lower Manhattan,True Stories,2,0,0,0,False
+Alamo,Alamo Lower Manhattan,Victorian Psycho,2,0,0,0,False
+Alamo,Alamo Lower Manhattan,Wicker,4,0,1,-1,True
+Alamo,Alamo Lower Manhattan,Wild Horse Nine,13,1,4,-3,True
+Alamo,Alamo Lower Manhattan,Wildwood,12,0,3,-3,True
+Alamo,Alamo Lower Manhattan,You Can See Everything,10,0,3,-3,True
+Alamo,Alamo Staten Island,Bitter Christmas,9,1,3,-2,True
+Alamo,Alamo Staten Island,Club Kid,11,0,3,-3,True
+Alamo,Alamo Staten Island,Doctor Who: The Satan Pit,1,0,0,0,False
+Alamo,Alamo Staten Island,Ebenezer,25,1,4,-3,True
+Alamo,Alamo Staten Island,Elsinore,8,0,2,-2,True
+Alamo,Alamo Staten Island,Focker In Law,13,1,4,-3,True
+Alamo,Alamo Staten Island,Hexed,13,0,4,-4,True
+Alamo,Alamo Staten Island,How to Rob a Bank,10,0,3,-3,True
+Alamo,Alamo Staten Island,I Play Rocky,30,1,4,-3,True
+Alamo,Alamo Staten Island,NOFX: 40 YEARS OF FUCKIN' UP,1,0,0,0,False
+Alamo,Alamo Staten Island,Paper Tiger,29,0,4,-4,True
+Alamo,Alamo Staten Island,Pearl,1,0,0,0,False
+Alamo,Alamo Staten Island,Planes Trains Automobiles,2,0,0,0,False
+Alamo,Alamo Staten Island,The Cat in the Hat (2026),17,1,4,-3,True
+Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,71,2,4,-2,True
+Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping Book Club Dress-Up Screening,1,0,0,0,False
+Alamo,Alamo Staten Island,The Room A Tribute,1,0,0,0,False
+Alamo,Alamo Staten Island,True Stories,1,0,0,0,False
+Alamo,Alamo Staten Island,Wild Horse Nine,6,0,2,-2,True
+Alamo,Alamo Staten Island,Wildwood,2,0,0,0,False
+Alamo,Alamo Staten Island,You Can See Everything,8,0,2,-2,True

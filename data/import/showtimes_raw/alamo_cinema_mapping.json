@@ -1,0 +1,12 @@
+{
+  "alamo_locations": {
+    "2101": "downtown-brooklyn",
+    "2102": "staten-island",
+    "2103": "lower-manhattan"
+  },
+  "cinema_id_to_location": {
+    "2101": "Downtown Brooklyn",
+    "2102": "Staten Island",
+    "2103": "Lower Manhattan"
+  }
+}

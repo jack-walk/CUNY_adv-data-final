@@ -1,0 +1,63 @@
+chain,theater,film,count,oc_actual,oc_required,over_under,is_violation
+Alamo,Alamo Downtown Brooklyn,Behemoth,28,0,4,-4,True
+Alamo,Alamo Downtown Brooklyn,Billy Joel Tonight,1,0,0,0,False
+Alamo,Alamo Downtown Brooklyn,Bitter Christmas,6,2,2,0,False
+Alamo,Alamo Downtown Brooklyn,Club Kid,28,4,4,0,False
+Alamo,Alamo Downtown Brooklyn,Elf,2,0,0,0,False
+Alamo,Alamo Downtown Brooklyn,Elsinore,25,4,4,0,False
+Alamo,Alamo Downtown Brooklyn,Focker In Law,28,4,4,0,False
+Alamo,Alamo Downtown Brooklyn,Godzilla Minus Zero Minus Color,4,0,1,-1,True
+Alamo,Alamo Downtown Brooklyn,Hexed,30,4,4,0,False
+Alamo,Alamo Downtown Brooklyn,I Play Rocky,24,4,4,0,False
+Alamo,Alamo Downtown Brooklyn,Josephine,1,0,0,0,False
+Alamo,Alamo Downtown Brooklyn,Minotaur,20,4,4,0,False
+Alamo,Alamo Downtown Brooklyn,Movie Party Elf Movie Party Sing Along,1,0,0,0,False
+Alamo,Alamo Downtown Brooklyn,Movie Party National Lampoons Christmas Vacation,1,0,0,0,False
+Alamo,Alamo Downtown Brooklyn,Paper Tiger,26,4,4,0,False
+Alamo,Alamo Downtown Brooklyn,Special Event The Departed 20Th Anniversary,2,0,0,0,False
+Alamo,Alamo Downtown Brooklyn,Terror Tuesday Hallucinations,1,0,0,0,False
+Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,62,4,4,0,False
+Alamo,Alamo Downtown Brooklyn,Violent Night 2,28,0,4,-4,True
+Alamo,Alamo Downtown Brooklyn,Weird Wednesday Thank God Its Friday On 35Mm,1,0,0,0,False
+Alamo,Alamo Lower Manhattan,Advance Screening Zero A D The Birth Of Christ Hdr By Barco Early Access,1,0,0,0,False
+Alamo,Alamo Lower Manhattan,Behemoth,23,0,4,-4,True
+Alamo,Alamo Lower Manhattan,Billy Joel Tonight,1,0,0,0,False
+Alamo,Alamo Lower Manhattan,Club Kid,2,0,0,0,False
+Alamo,Alamo Lower Manhattan,Ebenezer,21,4,4,0,False
+Alamo,Alamo Lower Manhattan,Elf,1,0,0,0,False
+Alamo,Alamo Lower Manhattan,Focker In Law,29,4,4,0,False
+Alamo,Alamo Lower Manhattan,Hexed,26,2,4,-2,True
+Alamo,Alamo Lower Manhattan,I Play Rocky,22,5,4,1,False
+Alamo,Alamo Lower Manhattan,Movie Party Elf Movie Party Sing Along,1,0,0,0,False
+Alamo,Alamo Lower Manhattan,Paper Tiger,7,1,2,-1,True
+Alamo,Alamo Lower Manhattan,Special Event Romeo Juliet 30Th Anniversary,2,0,0,0,False
+Alamo,Alamo Lower Manhattan,Special Event The Departed 20Th Anniversary,1,0,0,0,False
+Alamo,Alamo Lower Manhattan,Spider Man Brand New Brand New Day,14,3,4,-1,True
+Alamo,Alamo Lower Manhattan,Terror Tuesday American Psycho The King Of The Full Moon Night,1,0,0,0,False
+Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,26,4,4,0,False
+Alamo,Alamo Lower Manhattan,Violent Night 2,23,4,4,0,False
+Alamo,Alamo Staten Island,Behemoth,28,0,4,-4,True
+Alamo,Alamo Staten Island,Billy Joel Tonight,2,0,0,0,False
+Alamo,Alamo Staten Island,Bitter Christmas,2,0,0,0,False
+Alamo,Alamo Staten Island,Club Kid,28,0,4,-4,True
+Alamo,Alamo Staten Island,Elf,2,0,0,0,False
+Alamo,Alamo Staten Island,Elsinore,27,1,4,-3,True
+Alamo,Alamo Staten Island,Focker In Law,28,3,4,-1,True
+Alamo,Alamo Staten Island,Hexed,25,0,4,-4,True
+Alamo,Alamo Staten Island,I Play Rocky,24,2,4,-2,True
+Alamo,Alamo Staten Island,Lucid,1,0,0,0,False
+Alamo,Alamo Staten Island,Movie Party Elf Movie Party Sing Along,2,0,0,0,False
+Alamo,Alamo Staten Island,Movie Party National Lampoons Christmas Vacation,1,0,0,0,False
+Alamo,Alamo Staten Island,Movie Party The Polar Express,1,0,0,0,False
+Alamo,Alamo Staten Island,Paper Tiger,27,2,4,-2,True
+Alamo,Alamo Staten Island,Prince 3121 Las Vegas Live,2,0,0,0,False
+Alamo,Alamo Staten Island,Ray Gunn,28,2,4,-2,True
+Alamo,Alamo Staten Island,Special Event Game With Pre Recorded Q A,1,0,0,0,False
+Alamo,Alamo Staten Island,Special Event The Departed 20Th Anniversary,5,0,2,-2,True
+Alamo,Alamo Staten Island,Spider Man Brand New Brand New Day,28,2,4,-2,True
+Alamo,Alamo Staten Island,Terror Tuesday American Psycho The King Of The Full Moon Night,1,0,0,0,False
+Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,53,4,4,0,False
+Alamo,Alamo Staten Island,The Spiral,3,0,0,0,False
+Alamo,Alamo Staten Island,Violent Night 2,28,4,4,0,False
+Alamo,Alamo Staten Island,Wildwood,2,0,0,0,False
+Alamo,Alamo Staten Island,You Can See Everything,2,0,0,0,False

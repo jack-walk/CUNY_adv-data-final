@@ -1,0 +1,224 @@
+chain,theater,film,count,oc_actual,oc_required,over_under,is_violation
+AMC,AMC 19th St. East 6,AMC Screen Unseen: December 7,1,0,0,0,False
+AMC,AMC 19th St. East 6,Behemoth!,29,2,4,-2,True
+AMC,AMC 19th St. East 6,Club Kid,29,2,4,-2,True
+AMC,AMC 19th St. East 6,Elsinore,28,3,4,-1,True
+AMC,AMC 19th St. East 6,Focker In-Law,32,2,4,-2,True
+AMC,AMC 19th St. East 6,La Bola Negra,2,0,0,0,False
+AMC,AMC 19th St. East 6,MET Opera: Samson et Dalila (2026),1,0,0,0,False
+AMC,AMC 19th St. East 6,MET Opera: Samson et Dalila Encore (2026),1,0,0,0,False
+AMC,AMC 19th St. East 6,The Hunger Games: Sunrise on the Reaping,29,2,4,-2,True
+AMC,AMC 19th St. East 6,Wild Horse Nine,15,2,4,-2,True
+AMC,AMC 19th St. East 6,You Can See Everything,7,1,2,-1,True
+AMC,AMC 34th Street 14,AMC Screen Unseen: December 7,1,0,0,0,False
+AMC,AMC 34th Street 14,Above the Below,5,2,2,0,False
+AMC,AMC 34th Street 14,Behemoth!,34,4,4,0,False
+AMC,AMC 34th Street 14,Club Kid,36,4,4,0,False
+AMC,AMC 34th Street 14,Disney's Hexed,32,4,4,0,False
+AMC,AMC 34th Street 14,Ebenezer,26,4,4,0,False
+AMC,AMC 34th Street 14,Elsinore,13,4,4,0,False
+AMC,AMC 34th Street 14,Focker In-Law,41,4,4,0,False
+AMC,AMC 34th Street 14,George Michael: The Faith Tour,3,0,0,0,False
+AMC,AMC 34th Street 14,Gotta Have Faith: George Michael IMAX Early Access,1,0,0,0,False
+AMC,AMC 34th Street 14,I Play Rocky,23,3,4,-1,True
+AMC,AMC 34th Street 14,November 1963,6,2,2,0,False
+AMC,AMC 34th Street 14,Paper Tiger,9,2,3,-1,True
+AMC,AMC 34th Street 14,Prince 3121 Las Vegas Live,2,0,0,0,False
+AMC,AMC 34th Street 14,Project Hail Mary,2,0,0,0,False
+AMC,AMC 34th Street 14,Spider-Man: (Brand New) Brand New Day,39,4,4,0,False
+AMC,AMC 34th Street 14,The Further Mis-Adventures Of Cliff Booth,24,4,4,0,False
+AMC,AMC 34th Street 14,The Hunger Games: Sunrise on the Reaping,54,4,4,0,False
+AMC,AMC 34th Street 14,Violent Night 2,32,3,4,-1,True
+AMC,AMC 34th Street 14,Wild Horse Nine,7,3,2,1,False
+AMC,AMC 34th Street 14,Wildwood,9,2,3,-1,True
+AMC,AMC 34th Street 14,You Can See Everything,1,0,0,0,False
+AMC,AMC 34th Street 14,ZERO A.D.: The Birth of Christ,4,0,1,-1,True
+AMC,AMC 34th Street 14,ZERO A.D.: The Birth of Christ Early Access Event,1,0,0,0,False
+AMC,AMC 84th Street 6,Disney's Hexed,31,2,4,-2,True
+AMC,AMC 84th Street 6,Focker In-Law,28,2,4,-2,True
+AMC,AMC 84th Street 6,I Play Rocky,3,0,0,0,False
+AMC,AMC 84th Street 6,Paper Tiger,13,2,4,-2,True
+AMC,AMC 84th Street 6,Spider-Man: (Brand New) Brand New Day,14,2,4,-2,True
+AMC,AMC 84th Street 6,The Hunger Games: Sunrise on the Reaping,24,2,4,-2,True
+AMC,AMC 84th Street 6,Violent Night 2,28,2,4,-2,True
+AMC,AMC 84th Street 6,You Can See Everything,22,2,4,-2,True
+AMC,AMC Bay Plaza Cinema 13,AMC Screen Unseen: December 7,1,0,0,0,False
+AMC,AMC Bay Plaza Cinema 13,Above the Below,15,3,4,-1,True
+AMC,AMC Bay Plaza Cinema 13,Behemoth!,28,4,4,0,False
+AMC,AMC Bay Plaza Cinema 13,Clayface,13,0,4,-4,True
+AMC,AMC Bay Plaza Cinema 13,Club Kid,7,0,2,-2,True
+AMC,AMC Bay Plaza Cinema 13,Disney's Hexed,28,4,4,0,False
+AMC,AMC Bay Plaza Cinema 13,Ebenezer,14,0,4,-4,True
+AMC,AMC Bay Plaza Cinema 13,Focker In-Law,28,4,4,0,False
+AMC,AMC Bay Plaza Cinema 13,George Michael: The Faith Tour,3,0,0,0,False
+AMC,AMC Bay Plaza Cinema 13,Godzilla Minus Zero/Minus Color,2,0,0,0,False
+AMC,AMC Bay Plaza Cinema 13,I Play Rocky,22,2,4,-2,True
+AMC,AMC Bay Plaza Cinema 13,MET Opera: Samson et Dalila (2026),1,0,0,0,False
+AMC,AMC Bay Plaza Cinema 13,Paper Tiger,8,0,2,-2,True
+AMC,AMC Bay Plaza Cinema 13,Rehearsals for a Revolution,18,0,4,-4,True
+AMC,AMC Bay Plaza Cinema 13,Spider-Man: (Brand New) Brand New Day,33,3,4,-1,True
+AMC,AMC Bay Plaza Cinema 13,The Cat in the Hat,14,1,4,-3,True
+AMC,AMC Bay Plaza Cinema 13,The Hunger Games: Sunrise on the Reaping,54,1,4,-3,True
+AMC,AMC Bay Plaza Cinema 13,Violent Night 2,44,4,4,0,False
+AMC,AMC Bay Plaza Cinema 13,ZERO A.D.: The Birth of Christ,1,0,0,0,False
+AMC,AMC Bay Plaza Cinema 13,ZERO A.D.: The Birth of Christ Early Access Event,1,0,0,0,False
+AMC,AMC Bay Terrace 6,Behemoth!,26,2,4,-2,True
+AMC,AMC Bay Terrace 6,Disney's Hexed,31,2,4,-2,True
+AMC,AMC Bay Terrace 6,Ebenezer,25,2,4,-2,True
+AMC,AMC Bay Terrace 6,Focker In-Law,28,2,4,-2,True
+AMC,AMC Bay Terrace 6,I Play Rocky,4,0,1,-1,True
+AMC,AMC Bay Terrace 6,Paper Tiger,5,0,2,-2,True
+AMC,AMC Bay Terrace 6,Spider-Man: (Brand New) Brand New Day,12,1,3,-2,True
+AMC,AMC Bay Terrace 6,The Cat in the Hat,8,1,2,-1,True
+AMC,AMC Bay Terrace 6,The Hunger Games: Sunrise on the Reaping,22,2,4,-2,True
+AMC,AMC Bay Terrace 6,ZERO A.D.: The Birth of Christ,3,0,0,0,False
+AMC,AMC Empire 25,AMC Screen Unseen: December 7,1,0,0,0,False
+AMC,AMC Empire 25,Above the Below,35,4,4,0,False
+AMC,AMC Empire 25,Alias Rukmini,12,0,3,-3,True
+AMC,AMC Empire 25,Bad Santa,1,0,0,0,False
+AMC,AMC Empire 25,Behemoth!,40,4,4,0,False
+AMC,AMC Empire 25,Club Kid,20,4,4,0,False
+AMC,AMC Empire 25,Disney's Hexed,35,4,4,0,False
+AMC,AMC Empire 25,Dr. Seuss' How The Grinch Stole Christmas,3,0,0,0,False
+AMC,AMC Empire 25,Ebenezer,17,1,4,-3,True
+AMC,AMC Empire 25,Eetha,6,0,2,-2,True
+AMC,AMC Empire 25,Elf,1,0,0,0,False
+AMC,AMC Empire 25,Elsinore,16,4,4,0,False
+AMC,AMC Empire 25,Flavia Girl Detective,6,2,2,0,False
+AMC,AMC Empire 25,Focker In-Law,35,1,4,-3,True
+AMC,AMC Empire 25,George Michael: The Faith Tour,4,0,1,-1,True
+AMC,AMC Empire 25,Godzilla Minus Zero/Minus Color,2,0,0,0,False
+AMC,AMC Empire 25,Gotta Have Faith: George Michael IMAX Early Access,1,0,0,0,False
+AMC,AMC Empire 25,Gremlins,1,0,0,0,False
+AMC,AMC Empire 25,Hershey,6,2,2,0,False
+AMC,AMC Empire 25,I Play Rocky,28,3,4,-1,True
+AMC,AMC Empire 25,Ink,4,0,1,-1,True
+AMC,AMC Empire 25,Iron Boy,23,0,4,-4,True
+AMC,AMC Empire 25,Josephine,28,0,4,-4,True
+AMC,AMC Empire 25,La Bola Negra,33,4,4,0,False
+AMC,AMC Empire 25,Love Actually (HFS26),1,0,0,0,False
+AMC,AMC Empire 25,MET Opera: Samson et Dalila Encore (2026),2,0,0,0,False
+AMC,AMC Empire 25,Maatrubhumi: May War Rest in Peace,8,0,2,-2,True
+AMC,AMC Empire 25,Makkal Kaavalan,1,0,0,0,False
+AMC,AMC Empire 25,Minotaur,17,0,4,-4,True
+AMC,AMC Empire 25,November 1963,29,4,4,0,False
+AMC,AMC Empire 25,November 1963 special Q&A event with Dermot Mulroney,1,0,0,0,False
+AMC,AMC Empire 25,Popiwa,9,0,3,-3,True
+AMC,AMC Empire 25,Prince 3121 Las Vegas Live,5,0,2,-2,True
+AMC,AMC Empire 25,Project Hail Mary,4,0,1,-1,True
+AMC,AMC Empire 25,RBO - Nutcracker (2026),1,0,0,0,False
+AMC,AMC Empire 25,Romeo + Juliet 30th Anniversary,5,0,2,-2,True
+AMC,AMC Empire 25,Spider-Man: (Brand New) Brand New Day,58,4,4,0,False
+AMC,AMC Empire 25,The Departed: 20th Anniversary,10,0,3,-3,True
+AMC,AMC Empire 25,The Fox,12,2,3,-1,True
+AMC,AMC Empire 25,The Further Mis-Adventures Of Cliff Booth,24,4,4,0,False
+AMC,AMC Empire 25,The Gallerist,30,2,4,-2,True
+AMC,AMC Empire 25,The Holiday - 20th Anniversary,1,0,0,0,False
+AMC,AMC Empire 25,The Hunger Games: Sunrise on the Reaping,66,4,4,0,False
+AMC,AMC Empire 25,The Maltese Falcon 85th Anniversary,2,0,0,0,False
+AMC,AMC Empire 25,The Polar Express,1,0,0,0,False
+AMC,AMC Empire 25,Violent Night 2,38,2,4,-2,True
+AMC,AMC Empire 25,Vrushakarma,13,0,4,-4,True
+AMC,AMC Empire 25,Wild Horse Nine,8,2,2,0,False
+AMC,AMC Empire 25,Wildwood,19,4,4,0,False
+AMC,AMC Empire 25,You Can See Everything,26,4,4,0,False
+AMC,AMC Empire 25,ZERO A.D.: The Birth of Christ,7,0,2,-2,True
+AMC,AMC Empire 25,ZERO A.D.: The Birth of Christ Early Access Event,1,0,0,0,False
+AMC,AMC Fresh Meadows 7,AMC Screen Unseen: December 7,1,0,0,0,False
+AMC,AMC Fresh Meadows 7,Disney's Hexed,29,4,4,0,False
+AMC,AMC Fresh Meadows 7,Ebenezer,6,2,2,0,False
+AMC,AMC Fresh Meadows 7,Focker In-Law,32,5,4,1,False
+AMC,AMC Fresh Meadows 7,George Michael: The Faith Tour,2,0,0,0,False
+AMC,AMC Fresh Meadows 7,Godzilla Minus Zero/Minus Color,1,0,0,0,False
+AMC,AMC Fresh Meadows 7,Gotta Have Faith: George Michael IMAX Early Access,1,0,0,0,False
+AMC,AMC Fresh Meadows 7,I Play Rocky,23,4,4,0,False
+AMC,AMC Fresh Meadows 7,Project Hail Mary,3,0,0,0,False
+AMC,AMC Fresh Meadows 7,Spider-Man: (Brand New) Brand New Day,24,4,4,0,False
+AMC,AMC Fresh Meadows 7,The Further Mis-Adventures Of Cliff Booth,26,4,4,0,False
+AMC,AMC Fresh Meadows 7,The Hunger Games: Sunrise on the Reaping,28,4,4,0,False
+AMC,AMC Fresh Meadows 7,Violent Night 2,30,4,4,0,False
+AMC,AMC Kips Bay 15,AMC Screen Unseen: December 7,1,0,0,0,False
+AMC,AMC Kips Bay 15,Behemoth!,30,4,4,0,False
+AMC,AMC Kips Bay 15,Club Kid,14,3,4,-1,True
+AMC,AMC Kips Bay 15,Disney's Hexed,23,3,4,-1,True
+AMC,AMC Kips Bay 15,Elsinore,7,0,2,-2,True
+AMC,AMC Kips Bay 15,Focker In-Law,35,3,4,-1,True
+AMC,AMC Kips Bay 15,George Michael: The Faith Tour,2,0,0,0,False
+AMC,AMC Kips Bay 15,Gotta Have Faith: George Michael IMAX Early Access,1,0,0,0,False
+AMC,AMC Kips Bay 15,I Play Rocky,26,4,4,0,False
+AMC,AMC Kips Bay 15,Paper Tiger,10,0,3,-3,True
+AMC,AMC Kips Bay 15,Project Hail Mary,2,0,0,0,False
+AMC,AMC Kips Bay 15,Spider-Man: (Brand New) Brand New Day,28,2,4,-2,True
+AMC,AMC Kips Bay 15,The Further Mis-Adventures Of Cliff Booth,21,3,4,-1,True
+AMC,AMC Kips Bay 15,The Hunger Games: Sunrise on the Reaping,31,3,4,-1,True
+AMC,AMC Kips Bay 15,Violent Night 2,32,4,4,0,False
+AMC,AMC Kips Bay 15,Wild Horse Nine,6,0,2,-2,True
+AMC,AMC Kips Bay 15,You Can See Everything,11,2,3,-1,True
+AMC,AMC Kips Bay 15,ZERO A.D.: The Birth of Christ,2,0,0,0,False
+AMC,AMC Lincoln Square 13,AMC Screen Unseen: December 7,1,0,0,0,False
+AMC,AMC Lincoln Square 13,Behemoth!,46,4,4,0,False
+AMC,AMC Lincoln Square 13,Club Kid,32,3,4,-1,True
+AMC,AMC Lincoln Square 13,Disney's Hexed,29,4,4,0,False
+AMC,AMC Lincoln Square 13,Elsinore,35,4,4,0,False
+AMC,AMC Lincoln Square 13,Focker In-Law,33,4,4,0,False
+AMC,AMC Lincoln Square 13,George Michael: The Faith Tour- Intro with Co-Directors David Austin & Andrew Morahan,1,0,0,0,False
+AMC,AMC Lincoln Square 13,I Play Rocky,29,4,4,0,False
+AMC,AMC Lincoln Square 13,Project Hail Mary,3,0,0,0,False
+AMC,AMC Lincoln Square 13,Spider-Man: (Brand New) Brand New Day,15,0,4,-4,True
+AMC,AMC Lincoln Square 13,The Debut,19,0,4,-4,True
+AMC,AMC Lincoln Square 13,The Further Mis-Adventures Of Cliff Booth,18,0,4,-4,True
+AMC,AMC Lincoln Square 13,The Hunger Games: Sunrise on the Reaping,43,5,4,1,False
+AMC,AMC Lincoln Square 13,The Odyssey,2,0,0,0,False
+AMC,AMC Lincoln Square 13,Violent Night 2,33,4,4,0,False
+AMC,AMC Lincoln Square 13,Wild Horse Nine,27,2,4,-2,True
+AMC,AMC Lincoln Square 13,You Can See Everything,26,2,4,-2,True
+AMC,AMC Lincoln Square 13,ZERO A.D.: The Birth of Christ Early Access Event,1,0,0,0,False
+AMC,AMC Magic Johnson Harlem 9,AMC Screen Unseen: December 7,1,0,0,0,False
+AMC,AMC Magic Johnson Harlem 9,Above the Below,30,4,4,0,False
+AMC,AMC Magic Johnson Harlem 9,Club Kid,28,4,4,0,False
+AMC,AMC Magic Johnson Harlem 9,Disney's Hexed,28,4,4,0,False
+AMC,AMC Magic Johnson Harlem 9,Focker In-Law,28,4,4,0,False
+AMC,AMC Magic Johnson Harlem 9,George Michael: The Faith Tour,3,0,0,0,False
+AMC,AMC Magic Johnson Harlem 9,Godzilla Minus Zero/Minus Color,2,0,0,0,False
+AMC,AMC Magic Johnson Harlem 9,Prince 3121 Las Vegas Live,2,0,0,0,False
+AMC,AMC Magic Johnson Harlem 9,Project Hail Mary,1,0,0,0,False
+AMC,AMC Magic Johnson Harlem 9,Spider-Man: (Brand New) Brand New Day,27,4,4,0,False
+AMC,AMC Magic Johnson Harlem 9,The Cat in the Hat,14,4,4,0,False
+AMC,AMC Magic Johnson Harlem 9,The Hunger Games: Sunrise on the Reaping,38,4,4,0,False
+AMC,AMC Magic Johnson Harlem 9,Violent Night 2,28,4,4,0,False
+AMC,AMC Magic Johnson Harlem 9,Violent Night 2: Sensory Friendly Screening,1,0,0,0,False
+AMC,AMC Magic Johnson Harlem 9,You Can See Everything,6,4,2,2,False
+AMC,AMC Magic Johnson Harlem 9,ZERO A.D.: The Birth of Christ Early Access Event,1,0,0,0,False
+AMC,AMC Orpheum 7,AMC Screen Unseen: December 7,1,0,0,0,False
+AMC,AMC Orpheum 7,Behemoth!,22,4,4,0,False
+AMC,AMC Orpheum 7,Club Kid,1,0,0,0,False
+AMC,AMC Orpheum 7,Focker In-Law,22,4,4,0,False
+AMC,AMC Orpheum 7,Spider-Man: (Brand New) Brand New Day,6,4,2,2,False
+AMC,AMC Orpheum 7,The Hunger Games: Sunrise on the Reaping,28,4,4,0,False
+AMC,AMC Orpheum 7,Wild Horse Nine,7,3,2,1,False
+AMC,AMC Staten Island 11,AMC Screen Unseen: December 7,1,0,0,0,False
+AMC,AMC Staten Island 11,Behemoth!,28,4,4,0,False
+AMC,AMC Staten Island 11,Club Kid,7,4,2,2,False
+AMC,AMC Staten Island 11,Disney's Hexed,30,3,4,-1,True
+AMC,AMC Staten Island 11,Ebenezer,27,4,4,0,False
+AMC,AMC Staten Island 11,Focker In-Law,32,4,4,0,False
+AMC,AMC Staten Island 11,George Michael: The Faith Tour,1,0,0,0,False
+AMC,AMC Staten Island 11,Gotta Have Faith: George Michael IMAX Early Access,1,0,0,0,False
+AMC,AMC Staten Island 11,I Play Rocky,31,4,4,0,False
+AMC,AMC Staten Island 11,Project Hail Mary,2,0,0,0,False
+AMC,AMC Staten Island 11,Spider-Man: (Brand New) Brand New Day,28,4,4,0,False
+AMC,AMC Staten Island 11,The Cat in the Hat,8,4,2,2,False
+AMC,AMC Staten Island 11,The Further Mis-Adventures Of Cliff Booth,24,4,4,0,False
+AMC,AMC Staten Island 11,The Hunger Games: Sunrise on the Reaping,41,4,4,0,False
+AMC,AMC Staten Island 11,Violent Night 2,33,4,4,0,False
+AMC,AMC Staten Island 11,ZERO A.D.: The Birth of Christ,4,0,1,-1,True
+AMC,AMC Staten Island 11,ZERO A.D.: The Birth of Christ Early Access Event,1,0,0,0,False
+AMC,AMC Village 7,AMC Screen Unseen: December 7,1,0,0,0,False
+AMC,AMC Village 7,Disney's Hexed,29,4,4,0,False
+AMC,AMC Village 7,Focker In-Law,35,4,4,0,False
+AMC,AMC Village 7,George Michael: The Faith Tour,2,0,0,0,False
+AMC,AMC Village 7,I Play Rocky,26,4,4,0,False
+AMC,AMC Village 7,Spider-Man: (Brand New) Brand New Day,26,4,4,0,False
+AMC,AMC Village 7,The Hunger Games: Sunrise on the Reaping,29,4,4,0,False
+AMC,AMC Village 7,Violent Night 2,32,4,4,0,False
+AMC,AMC Village 7,You Can See Everything,22,4,4,0,False

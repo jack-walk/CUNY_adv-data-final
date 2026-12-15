@@ -1,0 +1,155 @@
+chain,theater,film,count,oc_actual,oc_required,over_under,is_violation
+Regal,Regal Atlas Park,BTS World Tour 'Arirang' in Kaohsiung: Live,2,0,0,0,False
+Regal,Regal Atlas Park,Clayface,17,4,4,0,False
+Regal,Regal Atlas Park,Ebenezer,31,4,4,0,False
+Regal,Regal Atlas Park,Festive Fun with Peppa,2,0,0,0,False
+Regal,Regal Atlas Park,Focker-in-Law,8,0,2,-2,True
+Regal,Regal Atlas Park,Ghost Soldier,6,0,2,-2,True
+Regal,Regal Atlas Park,Hexed,22,0,4,-4,True
+Regal,Regal Atlas Park,The Cat in the Hat,25,3,4,-1,True
+Regal,Regal Atlas Park,The Hunger Games: Sunrise on the Reaping,87,4,4,0,False
+Regal,Regal Atlas Park,Wildwood,13,4,4,0,False
+Regal,Regal Battery Park,Clayface,6,2,2,0,False
+Regal,Regal Battery Park,Club Kid,30,4,4,0,False
+Regal,Regal Battery Park,Ebenezer,25,2,4,-2,True
+Regal,Regal Battery Park,Festive Fun with Peppa,2,0,0,0,False
+Regal,Regal Battery Park,Focker-in-Law,9,1,3,-2,True
+Regal,Regal Battery Park,Giant - The Play,1,0,0,0,False
+Regal,Regal Battery Park,Hershey,2,0,0,0,False
+Regal,Regal Battery Park,Hexed,13,2,4,-2,True
+Regal,Regal Battery Park,How to Rob a Bank,9,2,3,-1,True
+Regal,Regal Battery Park,I Play Rocky,30,4,4,0,False
+Regal,Regal Battery Park,The Cat in the Hat,25,3,4,-1,True
+Regal,Regal Battery Park,The Hunger Games: Sunrise on the Reaping,74,4,4,0,False
+Regal,Regal Battery Park,Wild Horse Nine,26,4,4,0,False
+Regal,Regal Battery Park,You Can See Everything,27,2,4,-2,True
+Regal,Regal Bricktown Charleston,BTS World Tour 'Arirang' in Kaohsiung: Live,2,0,0,0,False
+Regal,Regal Bricktown Charleston,Ebenezer,26,2,4,-2,True
+Regal,Regal Bricktown Charleston,Focker-in-Law,11,0,3,-3,True
+Regal,Regal Bricktown Charleston,Ghost Soldier,5,0,2,-2,True
+Regal,Regal Bricktown Charleston,Hershey,11,0,3,-3,True
+Regal,Regal Bricktown Charleston,Hexed,23,0,4,-4,True
+Regal,Regal Bricktown Charleston,How to Rob a Bank,8,3,2,1,False
+Regal,Regal Bricktown Charleston,I Play Rocky,32,4,4,0,False
+Regal,Regal Bricktown Charleston,The Cat in the Hat,17,2,4,-2,True
+Regal,Regal Bricktown Charleston,The Hunger Games: Sunrise on the Reaping,96,4,4,0,False
+Regal,Regal Concourse,Clayface,24,4,4,0,False
+Regal,Regal Concourse,Ebenezer,31,5,4,1,False
+Regal,Regal Concourse,Focker-in-Law,7,0,2,-2,True
+Regal,Regal Concourse,Ghost Soldier,21,3,4,-1,True
+Regal,Regal Concourse,Hershey,2,0,0,0,False
+Regal,Regal Concourse,Hexed,22,0,4,-4,True
+Regal,Regal Concourse,How to Rob a Bank,21,4,4,0,False
+Regal,Regal Concourse,I Play Rocky,28,4,4,0,False
+Regal,Regal Concourse,The Cat in the Hat,21,5,4,1,False
+Regal,Regal Concourse,The Hunger Games: Sunrise on the Reaping,74,4,4,0,False
+Regal,Regal Essex Crossing,BTS World Tour 'Arirang' in Kaohsiung: Live,2,0,0,0,False
+Regal,Regal Essex Crossing,Club Kid,45,4,4,0,False
+Regal,Regal Essex Crossing,Doctor Who: The Satan Pit,2,0,0,0,False
+Regal,Regal Essex Crossing,Ebenezer,32,4,4,0,False
+Regal,Regal Essex Crossing,Elsinore,14,1,4,-3,True
+Regal,Regal Essex Crossing,Focker-in-Law,14,1,4,-3,True
+Regal,Regal Essex Crossing,Hershey,3,0,0,0,False
+Regal,Regal Essex Crossing,Hexed,16,0,4,-4,True
+Regal,Regal Essex Crossing,How to Rob a Bank,25,4,4,0,False
+Regal,Regal Essex Crossing,I Play Rocky,35,4,4,0,False
+Regal,Regal Essex Crossing,Paper Tiger,34,4,4,0,False
+Regal,Regal Essex Crossing,The Cat in the Hat,26,3,4,-1,True
+Regal,Regal Essex Crossing,The Hunger Games: Sunrise on the Reaping,71,4,4,0,False
+Regal,Regal Essex Crossing,The Only Living Pickpocket in New York,15,2,4,-2,True
+Regal,Regal Essex Crossing,Wicker,5,0,2,-2,True
+Regal,Regal Essex Crossing,Wild Horse Nine,34,4,4,0,False
+Regal,Regal Essex Crossing,Wildwood,10,2,3,-1,True
+Regal,Regal Essex Crossing,You Can See Everything,28,4,4,0,False
+Regal,Regal Tangram 4DX,BTS World Tour 'Arirang' in Kaohsiung: Live,2,0,0,0,False
+Regal,Regal Tangram 4DX,Clayface,7,0,2,-2,True
+Regal,Regal Tangram 4DX,Ebenezer,35,4,4,0,False
+Regal,Regal Tangram 4DX,Festive Fun with Peppa,2,0,0,0,False
+Regal,Regal Tangram 4DX,Focker-in-Law,10,0,3,-3,True
+Regal,Regal Tangram 4DX,Hexed,21,0,4,-4,True
+Regal,Regal Tangram 4DX,The Cat in the Hat,18,0,4,-4,True
+Regal,Regal Tangram 4DX,The Hunger Games: Sunrise on the Reaping,83,4,4,0,False
+Regal,Regal Times Square,Club Kid,35,4,4,0,False
+Regal,Regal Times Square,Ebenezer,47,5,4,1,False
+Regal,Regal Times Square,Focker-in-Law,19,0,4,-4,True
+Regal,Regal Times Square,Ghost Soldier,15,2,4,-2,True
+Regal,Regal Times Square,Giant - The Play,1,0,0,0,False
+Regal,Regal Times Square,Hershey,3,0,0,0,False
+Regal,Regal Times Square,Hexed,28,0,4,-4,True
+Regal,Regal Times Square,How to Rob a Bank,29,4,4,0,False
+Regal,Regal Times Square,The Cat in the Hat,31,4,4,0,False
+Regal,Regal Times Square,The Hunger Games: Sunrise on the Reaping,131,5,4,1,False
+Regal,Regal Times Square,Wicker,4,0,1,-1,True
+Regal,Regal Times Square,Wild Horse Nine,32,5,4,1,False
+Regal,Regal Times Square,You Can See Everything,27,0,4,-4,True
+Regal,Regal UA Kaufman Astoria RPX,Clayface,5,0,2,-2,True
+Regal,Regal UA Kaufman Astoria RPX,Club Kid,28,4,4,0,False
+Regal,Regal UA Kaufman Astoria RPX,Doctor Who: The Satan Pit,2,0,0,0,False
+Regal,Regal UA Kaufman Astoria RPX,Ebenezer,30,0,4,-4,True
+Regal,Regal UA Kaufman Astoria RPX,Focker-in-Law,14,0,4,-4,True
+Regal,Regal UA Kaufman Astoria RPX,Ghost Soldier,5,1,2,-1,True
+Regal,Regal UA Kaufman Astoria RPX,Hershey,2,0,0,0,False
+Regal,Regal UA Kaufman Astoria RPX,Hexed,20,2,4,-2,True
+Regal,Regal UA Kaufman Astoria RPX,How to Rob a Bank,20,4,4,0,False
+Regal,Regal UA Kaufman Astoria RPX,I Play Rocky,32,5,4,1,False
+Regal,Regal UA Kaufman Astoria RPX,Paper Tiger,14,0,4,-4,True
+Regal,Regal UA Kaufman Astoria RPX,The Cat in the Hat,24,3,4,-1,True
+Regal,Regal UA Kaufman Astoria RPX,The Hunger Games: Sunrise on the Reaping,113,4,4,0,False
+Regal,Regal UA Kaufman Astoria RPX,The Rings of Power S3 Ep7: Forging the One Ring,1,0,0,0,False
+Regal,Regal UA Kaufman Astoria RPX,Wild Horse Nine,7,0,2,-2,True
+Regal,Regal UA Kaufman Astoria RPX,Wildwood,14,2,4,-2,True
+Regal,Regal UA Kaufman Astoria RPX,You Can See Everything,18,4,4,0,False
+Regal,Regal UA Midway,BTS World Tour 'Arirang' in Kaohsiung: Live,3,0,0,0,False
+Regal,Regal UA Midway,Club Kid,9,1,3,-2,True
+Regal,Regal UA Midway,Ebenezer,25,3,4,-1,True
+Regal,Regal UA Midway,Festive Fun with Peppa,2,0,0,0,False
+Regal,Regal UA Midway,Focker-in-Law,7,0,2,-2,True
+Regal,Regal UA Midway,Forgotten Island,7,0,2,-2,True
+Regal,Regal UA Midway,Ghost Soldier,13,0,4,-4,True
+Regal,Regal UA Midway,Hexed,20,2,4,-2,True
+Regal,Regal UA Midway,How to Rob a Bank,5,0,2,-2,True
+Regal,Regal UA Midway,I Play Rocky,26,6,4,2,False
+Regal,Regal UA Midway,The Cat in the Hat,20,2,4,-2,True
+Regal,Regal UA Midway,The Hunger Games: Sunrise on the Reaping,61,4,4,0,False
+Regal,Regal UA Midway,You Can See Everything,3,0,0,0,False
+Regal,Regal UA Sheepshead Bay,BTS World Tour 'Arirang' in Kaohsiung: Live,4,0,1,-1,True
+Regal,Regal UA Sheepshead Bay,Clayface,27,3,4,-1,True
+Regal,Regal UA Sheepshead Bay,Club Kid,11,0,3,-3,True
+Regal,Regal UA Sheepshead Bay,Drummer Boy,2,0,0,0,False
+Regal,Regal UA Sheepshead Bay,Ebenezer,29,4,4,0,False
+Regal,Regal UA Sheepshead Bay,Festive Fun with Peppa,2,0,0,0,False
+Regal,Regal UA Sheepshead Bay,Focker-in-Law,16,0,4,-4,True
+Regal,Regal UA Sheepshead Bay,Ghost Soldier,17,4,4,0,False
+Regal,Regal UA Sheepshead Bay,Hershey,2,0,0,0,False
+Regal,Regal UA Sheepshead Bay,Hexed,19,1,4,-3,True
+Regal,Regal UA Sheepshead Bay,How to Rob a Bank,27,4,4,0,False
+Regal,Regal UA Sheepshead Bay,I Play Rocky,28,4,4,0,False
+Regal,Regal UA Sheepshead Bay,Paper Tiger,8,0,2,-2,True
+Regal,Regal UA Sheepshead Bay,The Cat in the Hat,35,4,4,0,False
+Regal,Regal UA Sheepshead Bay,The Hunger Games: Sunrise on the Reaping,131,4,4,0,False
+Regal,Regal UA Sheepshead Bay,The Rings of Power S3 Ep7: Forging the One Ring,1,0,0,0,False
+Regal,Regal Union Square ScreenX 4DX,BTS World Tour 'Arirang' in Kaohsiung: Live,2,0,0,0,False
+Regal,Regal Union Square ScreenX 4DX,CUT26: Blade II (2002),4,0,1,-1,True
+Regal,Regal Union Square ScreenX 4DX,CUT26: Cowboys & Aliens (2011),3,0,0,0,False
+Regal,Regal Union Square ScreenX 4DX,CUT26: Howard the Duck (1986),3,0,0,0,False
+Regal,Regal Union Square ScreenX 4DX,CUT26: The Hunger (1983),2,0,0,0,False
+Regal,Regal Union Square ScreenX 4DX,CUT26: The World's End (2013),2,0,0,0,False
+Regal,Regal Union Square ScreenX 4DX,CUT26: Vanilla Sky (2001),2,0,0,0,False
+Regal,Regal Union Square ScreenX 4DX,CUT26:The Fast and the Furious: Tokyo Drift (2006),3,0,0,0,False
+Regal,Regal Union Square ScreenX 4DX,Clayface,40,1,4,-3,True
+Regal,Regal Union Square ScreenX 4DX,Doctor Who: The Satan Pit,2,0,0,0,False
+Regal,Regal Union Square ScreenX 4DX,Drummer Boy,7,0,2,-2,True
+Regal,Regal Union Square ScreenX 4DX,Ebenezer,34,4,4,0,False
+Regal,Regal Union Square ScreenX 4DX,Festive Fun with Peppa,2,0,0,0,False
+Regal,Regal Union Square ScreenX 4DX,Focker-in-Law,16,0,4,-4,True
+Regal,Regal Union Square ScreenX 4DX,Ghost Soldier,13,2,4,-2,True
+Regal,Regal Union Square ScreenX 4DX,Giant - The Play,1,0,0,0,False
+Regal,Regal Union Square ScreenX 4DX,Hershey,5,0,2,-2,True
+Regal,Regal Union Square ScreenX 4DX,Hexed,22,0,4,-4,True
+Regal,Regal Union Square ScreenX 4DX,How to Rob a Bank,25,4,4,0,False
+Regal,Regal Union Square ScreenX 4DX,I Play Rocky,35,4,4,0,False
+Regal,Regal Union Square ScreenX 4DX,The Hunger Games: Sunrise on the Reaping,170,4,4,0,False
+Regal,Regal Union Square ScreenX 4DX,The Odyssey,18,0,4,-4,True
+Regal,Regal Union Square ScreenX 4DX,The Rings of Power S3 Ep7: Forging the One Ring,1,0,0,0,False
+Regal,Regal Union Square ScreenX 4DX,Victorian Psycho,34,4,4,0,False
+Regal,Regal Union Square ScreenX 4DX,You Can See Everything,53,4,4,0,False

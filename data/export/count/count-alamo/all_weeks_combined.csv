@@ -1,0 +1,194 @@
+chain,theater,film,count,oc_actual,oc_required,over_under,is_violation,week_start
+Alamo,Alamo Downtown Brooklyn,Bitter Christmas,12,0,3,-3,True,2026-11-20
+Alamo,Alamo Downtown Brooklyn,Club Kid,28,2,4,-2,True,2026-11-20
+Alamo,Alamo Downtown Brooklyn,Ebenezer,21,2,4,-2,True,2026-11-20
+Alamo,Alamo Downtown Brooklyn,Elsinore,32,1,4,-3,True,2026-11-20
+Alamo,Alamo Downtown Brooklyn,Focker In Law,11,0,3,-3,True,2026-11-20
+Alamo,Alamo Downtown Brooklyn,Hexed,16,0,4,-4,True,2026-11-20
+Alamo,Alamo Downtown Brooklyn,How to Rob a Bank,17,1,4,-3,True,2026-11-20
+Alamo,Alamo Downtown Brooklyn,I Play Rocky,27,1,4,-3,True,2026-11-20
+Alamo,Alamo Downtown Brooklyn,La Bola Negra,3,0,0,0,False,2026-11-20
+Alamo,Alamo Downtown Brooklyn,Paper Tiger,27,1,4,-3,True,2026-11-20
+Alamo,Alamo Downtown Brooklyn,Pearl,1,0,0,0,False,2026-11-20
+Alamo,Alamo Downtown Brooklyn,Planes Trains Automobiles,1,0,0,0,False,2026-11-20
+Alamo,Alamo Downtown Brooklyn,Point Blank (1967),1,0,0,0,False,2026-11-20
+Alamo,Alamo Downtown Brooklyn,"The Cook, The Thief, His Wife, &amp; Her Lover",1,0,0,0,False,2026-11-20
+Alamo,Alamo Downtown Brooklyn,The Host: 20th Anniversary,2,0,0,0,False,2026-11-20
+Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,62,2,4,-2,True,2026-11-20
+Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping Book Club Dress-Up Screening,1,0,0,0,False,2026-11-20
+Alamo,Alamo Downtown Brooklyn,The Lord of the Rings: The Rings of Power,1,0,0,0,False,2026-11-20
+Alamo,Alamo Downtown Brooklyn,The Room A Tribute,1,0,0,0,False,2026-11-20
+Alamo,Alamo Downtown Brooklyn,The Texas Chainsaw Massacre Part 2,1,0,0,0,False,2026-11-20
+Alamo,Alamo Downtown Brooklyn,Victorian Psycho,1,0,0,0,False,2026-11-20
+Alamo,Alamo Downtown Brooklyn,Weird Wednesday Billy Lynns Long Halftime Walk,1,0,0,0,False,2026-11-20
+Alamo,Alamo Downtown Brooklyn,Wild Horse Nine,21,1,4,-3,True,2026-11-20
+Alamo,Alamo Downtown Brooklyn,You Can See Everything,21,1,4,-3,True,2026-11-20
+Alamo,Alamo Lower Manhattan,Club Kid,22,0,4,-4,True,2026-11-20
+Alamo,Alamo Lower Manhattan,Crushed,1,0,0,0,False,2026-11-20
+Alamo,Alamo Lower Manhattan,Ebenezer,28,1,4,-3,True,2026-11-20
+Alamo,Alamo Lower Manhattan,Focker In Law,8,0,2,-2,True,2026-11-20
+Alamo,Alamo Lower Manhattan,Hexed,12,0,3,-3,True,2026-11-20
+Alamo,Alamo Lower Manhattan,How to Rob a Bank,15,1,4,-3,True,2026-11-20
+Alamo,Alamo Lower Manhattan,I Play Rocky,28,1,4,-3,True,2026-11-20
+Alamo,Alamo Lower Manhattan,In Transit,2,0,0,0,False,2026-11-20
+Alamo,Alamo Lower Manhattan,La Bola Negra,6,0,2,-2,True,2026-11-20
+Alamo,Alamo Lower Manhattan,My Brother's Wedding,1,0,0,0,False,2026-11-20
+Alamo,Alamo Lower Manhattan,NOFX: 40 YEARS OF FUCKIN' UP,1,0,0,0,False,2026-11-20
+Alamo,Alamo Lower Manhattan,Paper Tiger,27,1,4,-3,True,2026-11-20
+Alamo,Alamo Lower Manhattan,Pearl,1,0,0,0,False,2026-11-20
+Alamo,Alamo Lower Manhattan,Planes Trains Automobiles,1,0,0,0,False,2026-11-20
+Alamo,Alamo Lower Manhattan,Point Blank (1967),1,0,0,0,False,2026-11-20
+Alamo,Alamo Lower Manhattan,Queer Film Theory 101 Point Blank 1967,1,0,0,0,False,2026-11-20
+Alamo,Alamo Lower Manhattan,The Cat in the Hat (2026),5,0,2,-2,True,2026-11-20
+Alamo,Alamo Lower Manhattan,"The Cook, The Thief, His Wife, &amp; Her Lover",1,0,0,0,False,2026-11-20
+Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,68,1,4,-3,True,2026-11-20
+Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping Book Club Dress-Up Screening,1,0,0,0,False,2026-11-20
+Alamo,Alamo Lower Manhattan,True Stories,2,0,0,0,False,2026-11-20
+Alamo,Alamo Lower Manhattan,Victorian Psycho,2,0,0,0,False,2026-11-20
+Alamo,Alamo Lower Manhattan,Wicker,4,0,1,-1,True,2026-11-20
+Alamo,Alamo Lower Manhattan,Wild Horse Nine,13,1,4,-3,True,2026-11-20
+Alamo,Alamo Lower Manhattan,Wildwood,12,0,3,-3,True,2026-11-20
+Alamo,Alamo Lower Manhattan,You Can See Everything,10,0,3,-3,True,2026-11-20
+Alamo,Alamo Staten Island,Bitter Christmas,9,1,3,-2,True,2026-11-20
+Alamo,Alamo Staten Island,Club Kid,11,0,3,-3,True,2026-11-20
+Alamo,Alamo Staten Island,Doctor Who: The Satan Pit,1,0,0,0,False,2026-11-20
+Alamo,Alamo Staten Island,Ebenezer,25,1,4,-3,True,2026-11-20
+Alamo,Alamo Staten Island,Elsinore,8,0,2,-2,True,2026-11-20
+Alamo,Alamo Staten Island,Focker In Law,13,1,4,-3,True,2026-11-20
+Alamo,Alamo Staten Island,Hexed,13,0,4,-4,True,2026-11-20
+Alamo,Alamo Staten Island,How to Rob a Bank,10,0,3,-3,True,2026-11-20
+Alamo,Alamo Staten Island,I Play Rocky,30,1,4,-3,True,2026-11-20
+Alamo,Alamo Staten Island,NOFX: 40 YEARS OF FUCKIN' UP,1,0,0,0,False,2026-11-20
+Alamo,Alamo Staten Island,Paper Tiger,29,0,4,-4,True,2026-11-20
+Alamo,Alamo Staten Island,Pearl,1,0,0,0,False,2026-11-20
+Alamo,Alamo Staten Island,Planes Trains Automobiles,2,0,0,0,False,2026-11-20
+Alamo,Alamo Staten Island,The Cat in the Hat (2026),17,1,4,-3,True,2026-11-20
+Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,71,2,4,-2,True,2026-11-20
+Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping Book Club Dress-Up Screening,1,0,0,0,False,2026-11-20
+Alamo,Alamo Staten Island,The Room A Tribute,1,0,0,0,False,2026-11-20
+Alamo,Alamo Staten Island,True Stories,1,0,0,0,False,2026-11-20
+Alamo,Alamo Staten Island,Wild Horse Nine,6,0,2,-2,True,2026-11-20
+Alamo,Alamo Staten Island,Wildwood,2,0,0,0,False,2026-11-20
+Alamo,Alamo Staten Island,You Can See Everything,8,0,2,-2,True,2026-11-20
+Alamo,Alamo Downtown Brooklyn,Alamo Crafthouse Hexed,1,0,0,0,False,2026-11-27
+Alamo,Alamo Downtown Brooklyn,Batman Returns,2,0,0,0,False,2026-11-27
+Alamo,Alamo Downtown Brooklyn,Behemoth,3,0,0,0,False,2026-11-27
+Alamo,Alamo Downtown Brooklyn,Bitter Christmas,29,4,4,0,False,2026-11-27
+Alamo,Alamo Downtown Brooklyn,Club Kid,28,4,4,0,False,2026-11-27
+Alamo,Alamo Downtown Brooklyn,Ebenezer,6,2,2,0,False,2026-11-27
+Alamo,Alamo Downtown Brooklyn,Elsinore,31,4,4,0,False,2026-11-27
+Alamo,Alamo Downtown Brooklyn,Focker In Law,43,4,4,0,False,2026-11-27
+Alamo,Alamo Downtown Brooklyn,Hexed,38,4,4,0,False,2026-11-27
+Alamo,Alamo Downtown Brooklyn,How to Rob a Bank,1,0,0,0,False,2026-11-27
+Alamo,Alamo Downtown Brooklyn,I Play Rocky,25,4,4,0,False,2026-11-27
+Alamo,Alamo Downtown Brooklyn,Minotaur,2,0,0,0,False,2026-11-27
+Alamo,Alamo Downtown Brooklyn,Movie Party Elf Movie Party Sing Along,1,0,0,0,False,2026-11-27
+Alamo,Alamo Downtown Brooklyn,Movie Party Violent Night 2,1,0,0,0,False,2026-11-27
+Alamo,Alamo Downtown Brooklyn,Paper Tiger,28,4,4,0,False,2026-11-27
+Alamo,Alamo Downtown Brooklyn,Terror Tuesday Zodiac 2007 On 35Mm,1,0,0,0,False,2026-11-27
+Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,71,8,4,4,False,2026-11-27
+Alamo,Alamo Downtown Brooklyn,Tokyo Godfathers Subtitled,2,0,0,0,False,2026-11-27
+Alamo,Alamo Downtown Brooklyn,Video Vortex Mystery Transmission 042,1,0,0,0,False,2026-11-27
+Alamo,Alamo Downtown Brooklyn,Violent Night 2,2,0,0,0,False,2026-11-27
+Alamo,Alamo Downtown Brooklyn,Weird Wednesday Little Mother On 35Mm,1,0,0,0,False,2026-11-27
+Alamo,Alamo Downtown Brooklyn,Wild Horse Nine,6,2,2,0,False,2026-11-27
+Alamo,Alamo Downtown Brooklyn,You Can See Everything,8,3,2,1,False,2026-11-27
+Alamo,Alamo Lower Manhattan,Alamo Crafthouse Hexed,1,0,0,0,False,2026-11-27
+Alamo,Alamo Lower Manhattan,Batman Returns,1,0,0,0,False,2026-11-27
+Alamo,Alamo Lower Manhattan,Behemoth,2,0,0,0,False,2026-11-27
+Alamo,Alamo Lower Manhattan,Club Kid,22,0,4,-4,True,2026-11-27
+Alamo,Alamo Lower Manhattan,Ebenezer,24,3,4,-1,True,2026-11-27
+Alamo,Alamo Lower Manhattan,Focker In Law,28,3,4,-1,True,2026-11-27
+Alamo,Alamo Lower Manhattan,Hexed,30,2,4,-2,True,2026-11-27
+Alamo,Alamo Lower Manhattan,I Play Rocky,24,4,4,0,False,2026-11-27
+Alamo,Alamo Lower Manhattan,Movie Party Elf Movie Party Sing Along,1,0,0,0,False,2026-11-27
+Alamo,Alamo Lower Manhattan,Paper Tiger,23,3,4,-1,True,2026-11-27
+Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,44,3,4,-1,True,2026-11-27
+Alamo,Alamo Lower Manhattan,Tokyo Godfathers Subtitled,1,0,0,0,False,2026-11-27
+Alamo,Alamo Lower Manhattan,Violent Night 2,3,0,0,0,False,2026-11-27
+Alamo,Alamo Staten Island,Alamo Crafthouse Hexed,1,0,0,0,False,2026-11-27
+Alamo,Alamo Staten Island,Batman Returns,4,0,1,-1,True,2026-11-27
+Alamo,Alamo Staten Island,Behemoth,3,0,0,0,False,2026-11-27
+Alamo,Alamo Staten Island,Bitter Christmas,28,4,4,0,False,2026-11-27
+Alamo,Alamo Staten Island,Club Kid,34,0,4,-4,True,2026-11-27
+Alamo,Alamo Staten Island,Elsinore,31,4,4,0,False,2026-11-27
+Alamo,Alamo Staten Island,Focker In Law,35,4,4,0,False,2026-11-27
+Alamo,Alamo Staten Island,Hexed,30,0,4,-4,True,2026-11-27
+Alamo,Alamo Staten Island,I Play Rocky,31,4,4,0,False,2026-11-27
+Alamo,Alamo Staten Island,Live Q A Lunar Sway,1,0,0,0,False,2026-11-27
+Alamo,Alamo Staten Island,Live Q A Wto 99,1,0,0,0,False,2026-11-27
+Alamo,Alamo Staten Island,Movie Party Elf Movie Party Sing Along,2,0,0,0,False,2026-11-27
+Alamo,Alamo Staten Island,Movie Party Focker In Law,1,0,0,0,False,2026-11-27
+Alamo,Alamo Staten Island,Movie Party Violent Night 2,1,0,0,0,False,2026-11-27
+Alamo,Alamo Staten Island,Paper Tiger,33,4,4,0,False,2026-11-27
+Alamo,Alamo Staten Island,Prince 3121 Las Vegas Live,1,0,0,0,False,2026-11-27
+Alamo,Alamo Staten Island,Ray Gunn,3,0,0,0,False,2026-11-27
+Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,89,4,4,0,False,2026-11-27
+Alamo,Alamo Staten Island,Tokyo Godfathers Dubbed,2,0,0,0,False,2026-11-27
+Alamo,Alamo Staten Island,Tokyo Godfathers Subtitled,1,0,0,0,False,2026-11-27
+Alamo,Alamo Staten Island,Violent Night 2,2,0,0,0,False,2026-11-27
+Alamo,Alamo Staten Island,Wild Horse Nine,7,0,2,-2,True,2026-11-27
+Alamo,Alamo Staten Island,Wildwood,17,0,4,-4,True,2026-11-27
+Alamo,Alamo Staten Island,You Can See Everything,16,2,4,-2,True,2026-11-27
+Alamo,Alamo Downtown Brooklyn,Behemoth,28,0,4,-4,True,2026-12-04
+Alamo,Alamo Downtown Brooklyn,Billy Joel Tonight,1,0,0,0,False,2026-12-04
+Alamo,Alamo Downtown Brooklyn,Bitter Christmas,6,2,2,0,False,2026-12-04
+Alamo,Alamo Downtown Brooklyn,Club Kid,28,4,4,0,False,2026-12-04
+Alamo,Alamo Downtown Brooklyn,Elf,2,0,0,0,False,2026-12-04
+Alamo,Alamo Downtown Brooklyn,Elsinore,25,4,4,0,False,2026-12-04
+Alamo,Alamo Downtown Brooklyn,Focker In Law,28,4,4,0,False,2026-12-04
+Alamo,Alamo Downtown Brooklyn,Godzilla Minus Zero Minus Color,4,0,1,-1,True,2026-12-04
+Alamo,Alamo Downtown Brooklyn,Hexed,30,4,4,0,False,2026-12-04
+Alamo,Alamo Downtown Brooklyn,I Play Rocky,24,4,4,0,False,2026-12-04
+Alamo,Alamo Downtown Brooklyn,Josephine,1,0,0,0,False,2026-12-04
+Alamo,Alamo Downtown Brooklyn,Minotaur,20,4,4,0,False,2026-12-04
+Alamo,Alamo Downtown Brooklyn,Movie Party Elf Movie Party Sing Along,1,0,0,0,False,2026-12-04
+Alamo,Alamo Downtown Brooklyn,Movie Party National Lampoons Christmas Vacation,1,0,0,0,False,2026-12-04
+Alamo,Alamo Downtown Brooklyn,Paper Tiger,26,4,4,0,False,2026-12-04
+Alamo,Alamo Downtown Brooklyn,Special Event The Departed 20Th Anniversary,2,0,0,0,False,2026-12-04
+Alamo,Alamo Downtown Brooklyn,Terror Tuesday Hallucinations,1,0,0,0,False,2026-12-04
+Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,62,4,4,0,False,2026-12-04
+Alamo,Alamo Downtown Brooklyn,Violent Night 2,28,0,4,-4,True,2026-12-04
+Alamo,Alamo Downtown Brooklyn,Weird Wednesday Thank God Its Friday On 35Mm,1,0,0,0,False,2026-12-04
+Alamo,Alamo Lower Manhattan,Advance Screening Zero A D The Birth Of Christ Hdr By Barco Early Access,1,0,0,0,False,2026-12-04
+Alamo,Alamo Lower Manhattan,Behemoth,23,0,4,-4,True,2026-12-04
+Alamo,Alamo Lower Manhattan,Billy Joel Tonight,1,0,0,0,False,2026-12-04
+Alamo,Alamo Lower Manhattan,Club Kid,2,0,0,0,False,2026-12-04
+Alamo,Alamo Lower Manhattan,Ebenezer,21,4,4,0,False,2026-12-04
+Alamo,Alamo Lower Manhattan,Elf,1,0,0,0,False,2026-12-04
+Alamo,Alamo Lower Manhattan,Focker In Law,29,4,4,0,False,2026-12-04
+Alamo,Alamo Lower Manhattan,Hexed,26,2,4,-2,True,2026-12-04
+Alamo,Alamo Lower Manhattan,I Play Rocky,22,5,4,1,False,2026-12-04
+Alamo,Alamo Lower Manhattan,Movie Party Elf Movie Party Sing Along,1,0,0,0,False,2026-12-04
+Alamo,Alamo Lower Manhattan,Paper Tiger,7,1,2,-1,True,2026-12-04
+Alamo,Alamo Lower Manhattan,Special Event Romeo Juliet 30Th Anniversary,2,0,0,0,False,2026-12-04
+Alamo,Alamo Lower Manhattan,Special Event The Departed 20Th Anniversary,1,0,0,0,False,2026-12-04
+Alamo,Alamo Lower Manhattan,Spider Man Brand New Brand New Day,14,3,4,-1,True,2026-12-04
+Alamo,Alamo Lower Manhattan,Terror Tuesday American Psycho The King Of The Full Moon Night,1,0,0,0,False,2026-12-04
+Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,26,4,4,0,False,2026-12-04
+Alamo,Alamo Lower Manhattan,Violent Night 2,23,4,4,0,False,2026-12-04
+Alamo,Alamo Staten Island,Behemoth,28,0,4,-4,True,2026-12-04
+Alamo,Alamo Staten Island,Billy Joel Tonight,2,0,0,0,False,2026-12-04
+Alamo,Alamo Staten Island,Bitter Christmas,2,0,0,0,False,2026-12-04
+Alamo,Alamo Staten Island,Club Kid,28,0,4,-4,True,2026-12-04
+Alamo,Alamo Staten Island,Elf,2,0,0,0,False,2026-12-04
+Alamo,Alamo Staten Island,Elsinore,27,1,4,-3,True,2026-12-04
+Alamo,Alamo Staten Island,Focker In Law,28,3,4,-1,True,2026-12-04
+Alamo,Alamo Staten Island,Hexed,25,0,4,-4,True,2026-12-04
+Alamo,Alamo Staten Island,I Play Rocky,24,2,4,-2,True,2026-12-04
+Alamo,Alamo Staten Island,Lucid,1,0,0,0,False,2026-12-04
+Alamo,Alamo Staten Island,Movie Party Elf Movie Party Sing Along,2,0,0,0,False,2026-12-04
+Alamo,Alamo Staten Island,Movie Party National Lampoons Christmas Vacation,1,0,0,0,False,2026-12-04
+Alamo,Alamo Staten Island,Movie Party The Polar Express,1,0,0,0,False,2026-12-04
+Alamo,Alamo Staten Island,Paper Tiger,27,2,4,-2,True,2026-12-04
+Alamo,Alamo Staten Island,Prince 3121 Las Vegas Live,2,0,0,0,False,2026-12-04
+Alamo,Alamo Staten Island,Ray Gunn,28,2,4,-2,True,2026-12-04
+Alamo,Alamo Staten Island,Special Event Game With Pre Recorded Q A,1,0,0,0,False,2026-12-04
+Alamo,Alamo Staten Island,Special Event The Departed 20Th Anniversary,5,0,2,-2,True,2026-12-04
+Alamo,Alamo Staten Island,Spider Man Brand New Brand New Day,28,2,4,-2,True,2026-12-04
+Alamo,Alamo Staten Island,Terror Tuesday American Psycho The King Of The Full Moon Night,1,0,0,0,False,2026-12-04
+Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,53,4,4,0,False,2026-12-04
+Alamo,Alamo Staten Island,The Spiral,3,0,0,0,False,2026-12-04
+Alamo,Alamo Staten Island,Violent Night 2,28,4,4,0,False,2026-12-04
+Alamo,Alamo Staten Island,Wildwood,2,0,0,0,False,2026-12-04
+Alamo,Alamo Staten Island,You Can See Everything,2,0,0,0,False,2026-12-04

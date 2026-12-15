@@ -1,0 +1,61 @@
+chain,theater,film,count,oc_actual,oc_required,over_under,is_violation
+Alamo,Alamo Downtown Brooklyn,Alamo Crafthouse Hexed,1,0,0,0,False
+Alamo,Alamo Downtown Brooklyn,Batman Returns,2,0,0,0,False
+Alamo,Alamo Downtown Brooklyn,Behemoth,3,0,0,0,False
+Alamo,Alamo Downtown Brooklyn,Bitter Christmas,29,4,4,0,False
+Alamo,Alamo Downtown Brooklyn,Club Kid,28,4,4,0,False
+Alamo,Alamo Downtown Brooklyn,Ebenezer,6,2,2,0,False
+Alamo,Alamo Downtown Brooklyn,Elsinore,31,4,4,0,False
+Alamo,Alamo Downtown Brooklyn,Focker In Law,43,4,4,0,False
+Alamo,Alamo Downtown Brooklyn,Hexed,38,4,4,0,False
+Alamo,Alamo Downtown Brooklyn,How to Rob a Bank,1,0,0,0,False
+Alamo,Alamo Downtown Brooklyn,I Play Rocky,25,4,4,0,False
+Alamo,Alamo Downtown Brooklyn,Minotaur,2,0,0,0,False
+Alamo,Alamo Downtown Brooklyn,Movie Party Elf Movie Party Sing Along,1,0,0,0,False
+Alamo,Alamo Downtown Brooklyn,Movie Party Violent Night 2,1,0,0,0,False
+Alamo,Alamo Downtown Brooklyn,Paper Tiger,28,4,4,0,False
+Alamo,Alamo Downtown Brooklyn,Terror Tuesday Zodiac 2007 On 35Mm,1,0,0,0,False
+Alamo,Alamo Downtown Brooklyn,The Hunger Games: Sunrise on the Reaping,71,8,4,4,False
+Alamo,Alamo Downtown Brooklyn,Tokyo Godfathers Subtitled,2,0,0,0,False
+Alamo,Alamo Downtown Brooklyn,Video Vortex Mystery Transmission 042,1,0,0,0,False
+Alamo,Alamo Downtown Brooklyn,Violent Night 2,2,0,0,0,False
+Alamo,Alamo Downtown Brooklyn,Weird Wednesday Little Mother On 35Mm,1,0,0,0,False
+Alamo,Alamo Downtown Brooklyn,Wild Horse Nine,6,2,2,0,False
+Alamo,Alamo Downtown Brooklyn,You Can See Everything,8,3,2,1,False
+Alamo,Alamo Lower Manhattan,Alamo Crafthouse Hexed,1,0,0,0,False
+Alamo,Alamo Lower Manhattan,Batman Returns,1,0,0,0,False
+Alamo,Alamo Lower Manhattan,Behemoth,2,0,0,0,False
+Alamo,Alamo Lower Manhattan,Club Kid,22,0,4,-4,True
+Alamo,Alamo Lower Manhattan,Ebenezer,24,3,4,-1,True
+Alamo,Alamo Lower Manhattan,Focker In Law,28,3,4,-1,True
+Alamo,Alamo Lower Manhattan,Hexed,30,2,4,-2,True
+Alamo,Alamo Lower Manhattan,I Play Rocky,24,4,4,0,False
+Alamo,Alamo Lower Manhattan,Movie Party Elf Movie Party Sing Along,1,0,0,0,False
+Alamo,Alamo Lower Manhattan,Paper Tiger,23,3,4,-1,True
+Alamo,Alamo Lower Manhattan,The Hunger Games: Sunrise on the Reaping,44,3,4,-1,True
+Alamo,Alamo Lower Manhattan,Tokyo Godfathers Subtitled,1,0,0,0,False
+Alamo,Alamo Lower Manhattan,Violent Night 2,3,0,0,0,False
+Alamo,Alamo Staten Island,Alamo Crafthouse Hexed,1,0,0,0,False
+Alamo,Alamo Staten Island,Batman Returns,4,0,1,-1,True
+Alamo,Alamo Staten Island,Behemoth,3,0,0,0,False
+Alamo,Alamo Staten Island,Bitter Christmas,28,4,4,0,False
+Alamo,Alamo Staten Island,Club Kid,34,0,4,-4,True
+Alamo,Alamo Staten Island,Elsinore,31,4,4,0,False
+Alamo,Alamo Staten Island,Focker In Law,35,4,4,0,False
+Alamo,Alamo Staten Island,Hexed,30,0,4,-4,True
+Alamo,Alamo Staten Island,I Play Rocky,31,4,4,0,False
+Alamo,Alamo Staten Island,Live Q A Lunar Sway,1,0,0,0,False
+Alamo,Alamo Staten Island,Live Q A Wto 99,1,0,0,0,False
+Alamo,Alamo Staten Island,Movie Party Elf Movie Party Sing Along,2,0,0,0,False
+Alamo,Alamo Staten Island,Movie Party Focker In Law,1,0,0,0,False
+Alamo,Alamo Staten Island,Movie Party Violent Night 2,1,0,0,0,False
+Alamo,Alamo Staten Island,Paper Tiger,33,4,4,0,False
+Alamo,Alamo Staten Island,Prince 3121 Las Vegas Live,1,0,0,0,False
+Alamo,Alamo Staten Island,Ray Gunn,3,0,0,0,False
+Alamo,Alamo Staten Island,The Hunger Games: Sunrise on the Reaping,89,4,4,0,False
+Alamo,Alamo Staten Island,Tokyo Godfathers Dubbed,2,0,0,0,False
+Alamo,Alamo Staten Island,Tokyo Godfathers Subtitled,1,0,0,0,False
+Alamo,Alamo Staten Island,Violent Night 2,2,0,0,0,False
+Alamo,Alamo Staten Island,Wild Horse Nine,7,0,2,-2,True
+Alamo,Alamo Staten Island,Wildwood,17,0,4,-4,True
+Alamo,Alamo Staten Island,You Can See Everything,16,2,4,-2,True

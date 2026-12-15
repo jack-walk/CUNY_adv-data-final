@@ -1,0 +1,198 @@
+chain,theater,film,count,oc_actual,oc_required,over_under,is_violation
+Regal,Regal Atlas Park,Behemoth!,22,4,4,0,False
+Regal,Regal Atlas Park,Clayface,13,0,4,-4,True
+Regal,Regal Atlas Park,Ebenezer,10,0,3,-3,True
+Regal,Regal Atlas Park,Focker-in-Law,27,4,4,0,False
+Regal,Regal Atlas Park,Hexed,24,2,4,-2,True
+Regal,Regal Atlas Park,"Spider-Man: ""Brand New"" Brand New Day",20,0,4,-4,True
+Regal,Regal Atlas Park,"Spider-Man: ""Brand New"" Day",4,4,1,3,False
+Regal,Regal Atlas Park,The Cat in the Hat,13,0,4,-4,True
+Regal,Regal Atlas Park,The Hunger Games: Sunrise on the Reaping,38,4,4,0,False
+Regal,Regal Atlas Park,Violent Night 2,25,4,4,0,False
+Regal,Regal Atlas Park,Zero A.D.: The Birth of Christ,6,0,2,-2,True
+Regal,Regal Battery Park,Behemoth!,28,4,4,0,False
+Regal,Regal Battery Park,Club Kid,10,3,3,0,False
+Regal,Regal Battery Park,Focker-in-Law,30,2,4,-2,True
+Regal,Regal Battery Park,HS26: Christmas in Connecticut (1945),1,0,0,0,False
+Regal,Regal Battery Park,HS26: Elf (2003),1,0,0,0,False
+Regal,Regal Battery Park,HS26: King of Kings (2025),1,0,0,0,False
+Regal,Regal Battery Park,HS26: Klaus (2019),1,0,0,0,False
+Regal,Regal Battery Park,HS26: The Grinch (2018),1,0,0,0,False
+Regal,Regal Battery Park,HS26: The Polar Express (2004),1,0,0,0,False
+Regal,Regal Battery Park,Hexed,28,4,4,0,False
+Regal,Regal Battery Park,I Play Rocky,21,0,4,-4,True
+Regal,Regal Battery Park,Met Op: Samson et Dalila Encore,1,0,0,0,False
+Regal,Regal Battery Park,Paper Tiger,7,2,2,0,False
+Regal,Regal Battery Park,"Spider-Man: ""Brand New"" Brand New Day",22,0,4,-4,True
+Regal,Regal Battery Park,"Spider-Man: ""Brand New"" Day",2,2,0,2,False
+Regal,Regal Battery Park,The Hunger Games: Sunrise on the Reaping,44,4,4,0,False
+Regal,Regal Battery Park,The Maltese Falcon 85th Anniversary,2,0,0,0,False
+Regal,Regal Battery Park,Violent Night 2,28,4,4,0,False
+Regal,Regal Battery Park,Wild Horse Nine,14,4,4,0,False
+Regal,Regal Battery Park,You Can See Everything,26,5,4,1,False
+Regal,Regal Battery Park,Zero A.D.: The Birth of Christ,4,0,1,-1,True
+Regal,Regal Bricktown Charleston,Behemoth!,21,4,4,0,False
+Regal,Regal Bricktown Charleston,Ebenezer,22,3,4,-1,True
+Regal,Regal Bricktown Charleston,Focker-in-Law,25,4,4,0,False
+Regal,Regal Bricktown Charleston,Hexed,22,4,4,0,False
+Regal,Regal Bricktown Charleston,Hexed (Sensory),1,0,0,0,False
+Regal,Regal Bricktown Charleston,I Play Rocky,23,4,4,0,False
+Regal,Regal Bricktown Charleston,"Spider-Man: ""Brand New"" Brand New Day",22,0,4,-4,True
+Regal,Regal Bricktown Charleston,"Spider-Man: ""Brand New"" Day",4,4,1,3,False
+Regal,Regal Bricktown Charleston,The Cat in the Hat,9,0,3,-3,True
+Regal,Regal Bricktown Charleston,The Hunger Games: Sunrise on the Reaping,30,4,4,0,False
+Regal,Regal Bricktown Charleston,Violent Night 2,30,4,4,0,False
+Regal,Regal Bricktown Charleston,Zero A.D.: The Birth of Christ,4,0,1,-1,True
+Regal,Regal Bricktown Charleston,Zero A.D.: The Birth of Christ Early Access,1,0,0,0,False
+Regal,Regal Concourse,Behemoth!,24,4,4,0,False
+Regal,Regal Concourse,Clayface,24,4,4,0,False
+Regal,Regal Concourse,Focker-in-Law,31,4,4,0,False
+Regal,Regal Concourse,HS26: Christmas in Connecticut (1945),1,0,0,0,False
+Regal,Regal Concourse,HS26: Elf (2003),1,0,0,0,False
+Regal,Regal Concourse,HS26: Klaus (2019),1,0,0,0,False
+Regal,Regal Concourse,HS26: The Grinch (2018),1,0,0,0,False
+Regal,Regal Concourse,HS26: The Polar Express (2004),3,0,0,0,False
+Regal,Regal Concourse,Hexed,31,4,4,0,False
+Regal,Regal Concourse,"Spider-Man: ""Brand New"" Brand New Day",24,0,4,-4,True
+Regal,Regal Concourse,The Cat in the Hat,29,4,4,0,False
+Regal,Regal Concourse,The Four: No One Fights Alone,21,0,4,-4,True
+Regal,Regal Concourse,The Hunger Games: Sunrise on the Reaping,36,5,4,1,False
+Regal,Regal Concourse,The Vile with on-screen Q&A ft. David Dastmalchian,1,0,0,0,False
+Regal,Regal Concourse,Violent Night 2,27,4,4,0,False
+Regal,Regal Concourse,Zero A.D.: The Birth of Christ,6,0,2,-2,True
+Regal,Regal Essex Crossing,Behemoth!,28,4,4,0,False
+Regal,Regal Essex Crossing,Club Kid,35,4,4,0,False
+Regal,Regal Essex Crossing,Elsinore,11,1,3,-2,True
+Regal,Regal Essex Crossing,Focker-in-Law,35,4,4,0,False
+Regal,Regal Essex Crossing,George Michael: The Faith Tour,2,0,0,0,False
+Regal,Regal Essex Crossing,Godzilla Minus Zero/Minus Color (Sub),2,0,0,0,False
+Regal,Regal Essex Crossing,Hexed,35,4,4,0,False
+Regal,Regal Essex Crossing,Met Op: Samson et Dalila,1,0,0,0,False
+Regal,Regal Essex Crossing,Paper Tiger,18,3,4,-1,True
+Regal,Regal Essex Crossing,Prince 3121 Las Vegas Live,2,0,0,0,False
+Regal,Regal Essex Crossing,Romeo + Juliet 30th Anniversary,4,0,1,-1,True
+Regal,Regal Essex Crossing,"Spider-Man: ""Brand New"" Brand New Day",29,0,4,-4,True
+Regal,Regal Essex Crossing,"Spider-Man: ""Brand New"" Day",4,4,1,3,False
+Regal,Regal Essex Crossing,The Departed - 20th Anniversary,9,0,3,-3,True
+Regal,Regal Essex Crossing,The Holiday 20th Anniversary,1,0,0,0,False
+Regal,Regal Essex Crossing,The Hunger Games: Sunrise on the Reaping,68,4,4,0,False
+Regal,Regal Essex Crossing,The Maltese Falcon 85th Anniversary,2,0,0,0,False
+Regal,Regal Essex Crossing,Violent Night 2,42,4,4,0,False
+Regal,Regal Essex Crossing,Wild Horse Nine,35,4,4,0,False
+Regal,Regal Essex Crossing,Wildwood,28,4,4,0,False
+Regal,Regal Essex Crossing,You Can See Everything,14,2,4,-2,True
+Regal,Regal Essex Crossing,Zero A.D.: The Birth of Christ,4,0,1,-1,True
+Regal,Regal Essex Crossing,Zero A.D.: The Birth of Christ Early Access,1,0,0,0,False
+Regal,Regal Tangram 4DX,Focker-in-Law,29,4,4,0,False
+Regal,Regal Tangram 4DX,Godzilla Minus Zero/Minus Color (Sub),2,0,0,0,False
+Regal,Regal Tangram 4DX,Hexed,28,4,4,0,False
+Regal,Regal Tangram 4DX,I Play Rocky,24,4,4,0,False
+Regal,Regal Tangram 4DX,"Spider-Man: ""Brand New"" Brand New Day",7,0,2,-2,True
+Regal,Regal Tangram 4DX,The Hunger Games: Sunrise on the Reaping,38,8,4,4,False
+Regal,Regal Tangram 4DX,Violent Night 2,45,7,4,3,False
+Regal,Regal Tangram 4DX,Zero A.D.: The Birth of Christ,4,0,1,-1,True
+Regal,Regal Times Square,Behemoth!,35,4,4,0,False
+Regal,Regal Times Square,Club Kid,15,8,4,4,False
+Regal,Regal Times Square,Ebenezer,35,6,4,2,False
+Regal,Regal Times Square,Focker-in-Law,35,3,4,-1,True
+Regal,Regal Times Square,Godzilla Minus Zero/Minus Color (Sub),2,0,0,0,False
+Regal,Regal Times Square,Hexed,51,5,4,1,False
+Regal,Regal Times Square,Jet Lag: The Game - Hide + Seek Italy,7,0,2,-2,True
+Regal,Regal Times Square,Power Trip + Live Q&A,2,0,0,0,False
+Regal,Regal Times Square,"Spider-Man: ""Brand New"" Brand New Day",29,0,4,-4,True
+Regal,Regal Times Square,The Cat in the Hat,7,0,2,-2,True
+Regal,Regal Times Square,The Hunger Games: Sunrise on the Reaping,74,4,4,0,False
+Regal,Regal Times Square,The Maltese Falcon 85th Anniversary,2,0,0,0,False
+Regal,Regal Times Square,The Vile with on-screen Q&A ft. David Dastmalchian,1,0,0,0,False
+Regal,Regal Times Square,Violent Night 2,64,6,4,2,False
+Regal,Regal Times Square,Wild Horse Nine,22,4,4,0,False
+Regal,Regal Times Square,You Can See Everything,7,2,2,0,False
+Regal,Regal Times Square,Zero A.D.: The Birth of Christ,5,0,2,-2,True
+Regal,Regal Times Square,Zero A.D.: The Birth of Christ Early Access,1,0,0,0,False
+Regal,Regal UA Kaufman Astoria RPX,Behemoth!,28,4,4,0,False
+Regal,Regal UA Kaufman Astoria RPX,Club Kid,11,3,3,0,False
+Regal,Regal UA Kaufman Astoria RPX,Ebenezer,24,8,4,4,False
+Regal,Regal UA Kaufman Astoria RPX,Focker-in-Law,35,5,4,1,False
+Regal,Regal UA Kaufman Astoria RPX,HS26: Christmas in Connecticut (1945),1,0,0,0,False
+Regal,Regal UA Kaufman Astoria RPX,HS26: Elf (2003),1,0,0,0,False
+Regal,Regal UA Kaufman Astoria RPX,HS26: King of Kings (2025),1,0,0,0,False
+Regal,Regal UA Kaufman Astoria RPX,HS26: Klaus (2019),1,0,0,0,False
+Regal,Regal UA Kaufman Astoria RPX,HS26: The Grinch (2018),1,0,0,0,False
+Regal,Regal UA Kaufman Astoria RPX,HS26: The Polar Express (2004),2,0,0,0,False
+Regal,Regal UA Kaufman Astoria RPX,Hexed,42,7,4,3,False
+Regal,Regal UA Kaufman Astoria RPX,Hexed (Sensory),1,0,0,0,False
+Regal,Regal UA Kaufman Astoria RPX,I Play Rocky,27,5,4,1,False
+Regal,Regal UA Kaufman Astoria RPX,Jet Lag: The Game - Hide + Seek Italy,3,0,0,0,False
+Regal,Regal UA Kaufman Astoria RPX,Met Op: Samson et Dalila Encore,2,0,0,0,False
+Regal,Regal UA Kaufman Astoria RPX,Paper Tiger,22,4,4,0,False
+Regal,Regal UA Kaufman Astoria RPX,Prince 3121 Las Vegas Live,3,0,0,0,False
+Regal,Regal UA Kaufman Astoria RPX,Project Hail Mary (Reissue),3,0,0,0,False
+Regal,Regal UA Kaufman Astoria RPX,"Spider-Man: ""Brand New"" Brand New Day",39,0,4,-4,True
+Regal,Regal UA Kaufman Astoria RPX,The Hunger Games: Sunrise on the Reaping,49,4,4,0,False
+Regal,Regal UA Kaufman Astoria RPX,The Vile with on-screen Q&A ft. David Dastmalchian,1,0,0,0,False
+Regal,Regal UA Kaufman Astoria RPX,Violent Night 2,54,4,4,0,False
+Regal,Regal UA Kaufman Astoria RPX,You Can See Everything,12,0,3,-3,True
+Regal,Regal UA Kaufman Astoria RPX,Zero A.D.: The Birth of Christ,4,0,1,-1,True
+Regal,Regal UA Kaufman Astoria RPX,Zero A.D.: The Birth of Christ Early Access,1,0,0,0,False
+Regal,Regal UA Midway,Behemoth!,24,4,4,0,False
+Regal,Regal UA Midway,Club Kid,9,1,3,-2,True
+Regal,Regal UA Midway,Ebenezer,6,1,2,-1,True
+Regal,Regal UA Midway,Focker-in-Law,25,4,4,0,False
+Regal,Regal UA Midway,Hexed,33,3,4,-1,True
+Regal,Regal UA Midway,I Play Rocky,23,4,4,0,False
+Regal,Regal UA Midway,"Spider-Man: ""Brand New"" Brand New Day",17,0,4,-4,True
+Regal,Regal UA Midway,"Spider-Man: ""Brand New"" Day",4,4,1,3,False
+Regal,Regal UA Midway,The Cat in the Hat,6,1,2,-1,True
+Regal,Regal UA Midway,The Hunger Games: Sunrise on the Reaping,22,3,4,-1,True
+Regal,Regal UA Midway,Violent Night 2,27,4,4,0,False
+Regal,Regal UA Midway,Zero A.D.: The Birth of Christ,4,0,1,-1,True
+Regal,Regal UA Sheepshead Bay,Behemoth!,29,5,4,1,False
+Regal,Regal UA Sheepshead Bay,Club Kid,13,0,4,-4,True
+Regal,Regal UA Sheepshead Bay,Ebenezer,34,5,4,1,False
+Regal,Regal UA Sheepshead Bay,Focker-in-Law,58,7,4,3,False
+Regal,Regal UA Sheepshead Bay,HS26: Christmas in Connecticut (1945),2,0,0,0,False
+Regal,Regal UA Sheepshead Bay,HS26: Elf (2003),2,0,0,0,False
+Regal,Regal UA Sheepshead Bay,HS26: King of Kings (2025),2,0,0,0,False
+Regal,Regal UA Sheepshead Bay,HS26: Klaus (2019),2,0,0,0,False
+Regal,Regal UA Sheepshead Bay,HS26: The Grinch (2018),2,0,0,0,False
+Regal,Regal UA Sheepshead Bay,HS26: The Polar Express (2004),4,0,1,-1,True
+Regal,Regal UA Sheepshead Bay,Hexed,42,4,4,0,False
+Regal,Regal UA Sheepshead Bay,Hexed (Sensory),1,0,0,0,False
+Regal,Regal UA Sheepshead Bay,I Play Rocky,29,5,4,1,False
+Regal,Regal UA Sheepshead Bay,IMAX: George Michael: The Faith Tour Early Access,2,0,0,0,False
+Regal,Regal UA Sheepshead Bay,Met Op: Samson et Dalila Encore,2,0,0,0,False
+Regal,Regal UA Sheepshead Bay,Paper Tiger,5,0,2,-2,True
+Regal,Regal UA Sheepshead Bay,Prince 3121 Las Vegas Live,2,0,0,0,False
+Regal,Regal UA Sheepshead Bay,Project Hail Mary (Reissue),3,0,0,0,False
+Regal,Regal UA Sheepshead Bay,"Spider-Man: ""Brand New"" Brand New Day",36,0,4,-4,True
+Regal,Regal UA Sheepshead Bay,The Cat in the Hat,14,0,4,-4,True
+Regal,Regal UA Sheepshead Bay,The Hunger Games: Sunrise on the Reaping,60,4,4,0,False
+Regal,Regal UA Sheepshead Bay,The Vile with on-screen Q&A ft. David Dastmalchian,1,0,0,0,False
+Regal,Regal UA Sheepshead Bay,Violent Night 2,62,4,4,0,False
+Regal,Regal UA Sheepshead Bay,Zero A.D.: The Birth of Christ,4,0,1,-1,True
+Regal,Regal UA Sheepshead Bay,Zero A.D.: The Birth of Christ Early Access,1,0,0,0,False
+Regal,Regal Union Square ScreenX 4DX,Behemoth!,56,5,4,1,False
+Regal,Regal Union Square ScreenX 4DX,Clayface,7,0,2,-2,True
+Regal,Regal Union Square ScreenX 4DX,Ebenezer,7,0,2,-2,True
+Regal,Regal Union Square ScreenX 4DX,Focker-in-Law,36,4,4,0,False
+Regal,Regal Union Square ScreenX 4DX,HS26: Christmas in Connecticut (1945),2,0,0,0,False
+Regal,Regal Union Square ScreenX 4DX,HS26: Elf (2003),5,0,2,-2,True
+Regal,Regal Union Square ScreenX 4DX,HS26: King of Kings (2025),1,0,0,0,False
+Regal,Regal Union Square ScreenX 4DX,HS26: Klaus (2019),3,0,0,0,False
+Regal,Regal Union Square ScreenX 4DX,HS26: The Grinch (2018),1,0,0,0,False
+Regal,Regal Union Square ScreenX 4DX,HS26: The Polar Express (2004),2,0,0,0,False
+Regal,Regal Union Square ScreenX 4DX,Hexed,45,4,4,0,False
+Regal,Regal Union Square ScreenX 4DX,I Play Rocky,32,5,4,1,False
+Regal,Regal Union Square ScreenX 4DX,Jet Lag: The Game - Hide + Seek Italy,3,0,0,0,False
+Regal,Regal Union Square ScreenX 4DX,Met Op: Samson et Dalila,1,0,0,0,False
+Regal,Regal Union Square ScreenX 4DX,Met Op: Samson et Dalila Encore,1,0,0,0,False
+Regal,Regal Union Square ScreenX 4DX,Royal Ballet: The Nutcracker (2025),1,0,0,0,False
+Regal,Regal Union Square ScreenX 4DX,"Spider-Man: ""Brand New"" Brand New Day",35,0,4,-4,True
+Regal,Regal Union Square ScreenX 4DX,The Gallerist,31,6,4,2,False
+Regal,Regal Union Square ScreenX 4DX,The Hunger Games: Sunrise on the Reaping,114,5,4,1,False
+Regal,Regal Union Square ScreenX 4DX,The Maltese Falcon 85th Anniversary,2,0,0,0,False
+Regal,Regal Union Square ScreenX 4DX,The Vile with on-screen Q&A ft. David Dastmalchian,1,0,0,0,False
+Regal,Regal Union Square ScreenX 4DX,Violent Night 2,75,4,4,0,False
+Regal,Regal Union Square ScreenX 4DX,You Can See Everything,29,5,4,1,False
+Regal,Regal Union Square ScreenX 4DX,Zero A.D.: The Birth of Christ,5,0,2,-2,True
+Regal,Regal Union Square ScreenX 4DX,Zero A.D.: The Birth of Christ Early Access,1,0,0,0,False
